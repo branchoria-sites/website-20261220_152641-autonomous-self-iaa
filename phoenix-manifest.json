@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "l1-20261220-c-autonomous-ai-agents",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Agent Autonomy",
+    "canonical_url": "https://branchoria-sites.github.io",
+    "description": "Practical guides on Agent Autonomy, organized for fast browsing and comparison.",
+    "primary_focus_id": "ai",
+    "focus_ids": [
+      "ai",
+      "technology"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-556150a75e23b76e8e4a",
+  "previous_release_id": "",
+  "generated_at": "2026-12-21T00:29:32Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "l1-20261220-c-autonomous-ai-agents:page:a86a1852c0effc8ab83f1aed",
+      "logical_id": "autonomous-and-self-improving-ai-a-6f4ff5",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/autonomous-and-self-improving-ai-agents/",
+      "title": "What Autonomous AI Agents Can Really Do Today",
+      "summary": "Autonomous AI agents are software systems that take a goal, plan and act over multiple steps, call tools, inspect results and revise with limited human intervention. Self-improving agents add a feedback loop that changes their prompts, memory, code or model weights.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "autonomous-and-self-improving-ai-agents"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:db471c8f62a7828fccfe020b32b030b2c0780e1ca6240a8f2def4124e8de3547",
+      "reconciliation_fingerprint": "sha256:e979d75375f6097377cac6cd723cca5d514320768714bba318603f82a48fd051",
+      "updated_at": "2026-12-21T00:29:17Z"
+    },
+    {
+      "id": "l1-20261220-c-autonomous-ai-agents:page:3d2a769b40480a6e5df92dc3",
+      "logical_id": "autonomous-and-self-improving-ai-a-6f4ff5-coding-agents-swe-bench-c050b4",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/can-ai-coding-agents-really-fix-real/",
+      "title": "Coding Agents",
+      "summary": "Benchmarks drawn from real GitHub issues show coding agents can close genuine bugs, but scores depend heavily on the scaffold around the model and the tests",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-c-autonomous-ai-agents:page:a86a1852c0effc8ab83f1aed"
+      },
+      "tags": [
+        "autonomous-and-self-improving-ai-agents",
+        "coding-agents"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:5cfc6a9064d46af4e9e9d1101af30d86083890f897e6f24a2f6503b1c4ca7a47",
+      "reconciliation_fingerprint": "sha256:e0375b92771821bbb5ae13f4b1bb7887ee7d60f0969fdd7d856fd79fc64e6f84",
+      "updated_at": "2026-12-21T00:29:21Z"
+    },
+    {
+      "id": "l1-20261220-c-autonomous-ai-agents:page:c4a78ca9fa2e6a72e38559df",
+      "logical_id": "autonomous-and-self-improving-ai-a-6f4ff5:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://branchoria-sites.github.io/autonomous-and-self-improving-ai-agents/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Autonomous and self improving AI agents, covering Coding Agents, Long Running AI Agents Fail On Repeated Attempts Because Reliability and Self Improvement.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-c-autonomous-ai-agents:page:a86a1852c0effc8ab83f1aed"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:e5a66f9b9fa219c1cf329a64436c60f028de78a3b9e755ea7462bccafb969d29",
+      "reconciliation_fingerprint": "sha256:b71c7432b50fab85cd89877a0c085a8e5378d31371ac01540d03ee22c4992700",
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "l1-20261220-c-autonomous-ai-agents:page:3a980d9245c91e3c63b58199",
+      "logical_id": "autonomous-and-self-improving-ai-a-6f4ff5-long-running-reliability-5b7711",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/long-running-ai-agents-fail-on-repeated/",
+      "title": "Long Running AI Agents Fail On Repeated Attempts...",
+      "summary": "Agents that solve a task once often fail on the second or tenth attempt, and benchmarks that repeat trials expose a reliability gap that single-run scores hide.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-c-autonomous-ai-agents:page:a86a1852c0effc8ab83f1aed"
+      },
+      "tags": [
+        "autonomous-and-self-improving-ai-agents",
+        "long-runs"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:95c6ac3ef5fe18b78b6f28057c08b8eba5059425747627f0be373bff5d770f4c",
+      "reconciliation_fingerprint": "sha256:eee2197f0c3e0d0fc3ae32d6cc2a1369f01feea05732f63e2314ea04c6aa1dd6",
+      "updated_at": "2026-12-21T00:29:26Z"
+    },
+    {
+      "id": "l1-20261220-c-autonomous-ai-agents:page:c6c03fe34f2d6ecf26984a27",
+      "logical_id": "autonomous-and-self-improving-ai-a-6f4ff5-self-improving-verifiers-3fae09",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/self-improvement/",
+      "title": "Self Improvement",
+      "summary": "Systems that rewrite their own prompts or code improve mainly where a reliable automated check exists, which is why narrow maths and game tasks show the",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-c-autonomous-ai-agents:page:a86a1852c0effc8ab83f1aed"
+      },
+      "tags": [
+        "autonomous-and-self-improving-ai-agents",
+        "self-improvement"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:79d84d87dcea9e745b2ff72f7e2a585f969f7dd83792ea822ecbfd4ed54071a3",
+      "reconciliation_fingerprint": "sha256:c863e0a4d89ddf9a3a6774661f40aa15161e79961961b46ca6a2e51b2a2ecfb5",
+      "updated_at": "2026-12-21T00:29:31Z"
+    }
+  ]
+}

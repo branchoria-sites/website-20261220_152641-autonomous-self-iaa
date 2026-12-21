@@ -1,0 +1,18 @@
+{
+ "brand_config_error": "",
+ "brand_name": "Agent Autonomy",
+ "brand_tokens_searched": [
+  "agent",
+  "autonomy"
+ ],
+ "full_phrase_match_count": 1,
+ "generated_at": "2026-12-21T00:29:52",
+ "message": "Configured brand appears verbatim in page sources. evidence=index.md: \"...g-ai-agents/' | relative_url }}\" title=\"agent autonomy\" aria-label=\"open page: agent autonomy\"...\"",
+ "page_sources_scanned": 6,
+ "page_sources_unread": 0,
+ "page_sources_unread_paths": [],
+ "schema_version": 2,
+ "token_match_count": 4,
+ "verdict": "coherent",
+ "warning": false
+}

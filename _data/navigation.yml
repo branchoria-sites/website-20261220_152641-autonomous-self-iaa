@@ -1,0 +1,17 @@
+sidebar_generated:
+- title: Autonomous and self improving AI agents
+  title_full: What Autonomous AI Agents Can Really Do Today
+  url: /autonomous-and-self-improving-ai-agents/
+  children:
+  - title: Coding Agents
+    title_full: Can AI Coding Agents Really Fix Real Software Bugs? | Agent Autonomy
+    url: /can-ai-coding-agents-really-fix-real/
+  - title: Long Running AI Agents Fail On Repeated
+    title_full: Why Long-Running AI Agents Fail on the Tenth Try | Agent Autonomy
+    url: /long-running-ai-agents-fail-on-repeated/
+  - title: Self Improvement
+    title_full: Self-Improving AI Agents Still Need a Verifier They Cannot Fool | Agent Autonomy
+    url: /self-improvement/
+  - title: All Topics
+    title_full: 'Autonomous and self improving AI agents: All Topics | Agent Autonomy'
+    url: /autonomous-and-self-improving-ai-agents/contents/

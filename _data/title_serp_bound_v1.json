@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "constraint": "TITLE_SERP_BOUND_V1",
+ "bound": 60,
+ "audited": 5,
+ "violations": 0,
+ "findings": [],
+ "grants_authority": false,
+ "enforced_findings": [
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+   "title": "Self Improving AI Agents Still Need a Verifier They Cannot Fool",
+   "char_count": 63,
+   "bound": 60,
+   "derived_serp_title": "Self Improving AI Agents Still Need a Verifier They Cannot",
+   "seo_title_set": true
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+{
+  "generated_at_utc": "2026-12-21T00:29:52.677359Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 5,
+    "visible_pages": 5,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 12,
+    "inline_internal_target_page_count": 4,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 5,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 2.4,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 16,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 5,
+    "visible_pages_with_related_report_panel": 4,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 80.0,
+    "average_related_report_links_per_visible_page": 3.2,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 46
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "title": "All Topics",
+        "permalink": "/autonomous-and-self-improving-ai-agents/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "title": "All Topics",
+        "permalink": "/autonomous-and-self-improving-ai-agents/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "title": "Coding Agents",
+        "permalink": "/can-ai-coding-agents-really-fix-real/",
+        "inline_inbound_count": 4
+      },
+      {
+        "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "title": "Self Improvement",
+        "permalink": "/self-improvement/",
+        "inline_inbound_count": 4
+      },
+      {
+        "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "title": "Long Running AI Agents Fail On Repeated Attempts...",
+        "permalink": "/long-running-ai-agents-fail-on-repeated/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "title": "What Autonomous AI Agents Can Really Do Today",
+        "permalink": "/autonomous-and-self-improving-ai-agents/",
+        "inline_inbound_count": 1
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "title": "All Topics",
+        "permalink": "/autonomous-and-self-improving-ai-agents/contents/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "title": "What Autonomous AI Agents Can Really Do Today",
+        "permalink": "/autonomous-and-self-improving-ai-agents/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "title": "Coding Agents",
+        "permalink": "/can-ai-coding-agents-really-fix-real/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "title": "Long Running AI Agents Fail On Repeated Attempts...",
+        "permalink": "/long-running-ai-agents-fail-on-repeated/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "title": "Self Improvement",
+        "permalink": "/self-improvement/",
+        "related_panel_inbound_count": 3
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "child"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "type": "child"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "child"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "child"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "parent"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "sibling"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "sibling"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "ancestor"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "parent"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "sibling"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "sibling"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "ancestor"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "parent"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "sibling"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "sibling"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "ancestor"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "parent"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "ancestor"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "related_report"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+        "to": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

@@ -1,0 +1,493 @@
+{
+  "site_id": "l1-20261220-c-autonomous-ai-agents",
+  "status": "measured",
+  "pages_read": 5,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "What Autonomous AI Agents Can Really Do Today",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 727,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 872,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What counts as an autonomous agent—and what does not",
+            "position": 2170,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Orchestration: simple graphs often beat elaborate role-play",
+            "position": 8629,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Coding agents: the clearest evidence, with caveats",
+            "position": 24734,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Self-improvement: four loops and one hard requirement",
+            "position": 36506,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Long-running autonomy: benchmarks expose the reliability gap",
+            "position": 48822,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Safety: self-modification raises the bar",
+            "position": 54548,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to tell durable progress from a demo",
+            "position": 62361,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 68473,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "AI ARTIFICIAL INTELLIGENCE . 2001 ORIGINAL MOVIE POSTER vintage 24 YEARS OLD",
+            "position": 74388,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "METAL POSTER A.I. Artificial Intelligence SIGN PLAQUE Film Movie A6 A5 A4 A3",
+            "position": 79616,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "AI - Artificial Intelligence (Poster + Slipcase) Blu-Ray",
+            "position": 83956,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "METAL POSTER A.I. Artificial Intelligence SIGN PLAQUE Film Movie A6 A5 A4 A3",
+            "position": 88308,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 91854,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can AI Coding Agents Really Fix Real Software Bugs?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1045,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1190,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2511,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to tell whether a coding agent can fix your bug",
+            "position": 5306,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What SWE-bench actually measures",
+            "position": 14420,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Scaffolding moves the score more than the model",
+            "position": 22921,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where benchmark wins stop being deployable fixes",
+            "position": 30567,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where coding agents are worth using now",
+            "position": 39720,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 43216,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "A.I. Artificial Intelligence - Jude Law - One Sheet Cinema Poster",
+            "position": 49109,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "AI - Artificial Intelligence (Poster + Slipcase) Blu-Ray",
+            "position": 54281,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "METAL POSTER A.I. Artificial Intelligence SIGN PLAQUE Film Movie A6 A5 A4 A3",
+            "position": 58633,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "METAL POSTER A.I. Artificial Intelligence SIGN PLAQUE Film Movie A6 A5 A4 A3",
+            "position": 63013,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 66559,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Autonomous_and_self-improving_AI_a_6f4ff5_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Autonomous and self improving AI agents: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Autonomous and self improving AI agents",
+            "position": 61,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Why Long Running AI Agents Fail on the Tenth Try",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1033,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 4828,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 4973,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A reliability checklist for long-running agents",
+            "position": 6239,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What repeated-trial benchmarks actually show",
+            "position": 16273,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why the tenth attempt fails",
+            "position": 27834,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Guardrails that change the odds",
+            "position": 38865,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the evidence does not show",
+            "position": 48146,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 55611,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "AI ARTIFICIAL INTELLIGENCE . 2001 ORIGINAL MOVIE POSTER vintage 24 YEARS OLD",
+            "position": 61526,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "AI - Artificial Intelligence (Poster + Slipcase) Blu-Ray",
+            "position": 66714,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "A I Artificial Intelligence 4 Movie Poster Art Print Film Collector Dark RoomDec",
+            "position": 71490,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "METAL POSTER A.I. Artificial Intelligence SIGN PLAQUE Film Movie A6 A5 A4 A3",
+            "position": 76712,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 80258,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Self Improving AI Agents Still Need a Verifier They Cannot Fool",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1068,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1213,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2539,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Four loops, four verification burdens",
+            "position": 15796,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where automated verifiers delivered results",
+            "position": 24947,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "AlphaEvolve and FunSearch: exact mathematical checks",
+            "position": 25000,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Voyager and the Darwin Godel Machine: execution and tests",
+            "position": 29619,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What breaks the loop: gaming, forgetting and tampering",
+            "position": 36184,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A verifier checklist for self-improving agents",
+            "position": 48885,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 60974,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "A I Artificial Intelligence 4 Movie Poster Art Print Film Collector Dark RoomDec",
+            "position": 66889,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "A.I. Artificial Intelligence - Jude Law - One Sheet Cinema Poster",
+            "position": 72503,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "AI ARTIFICIAL INTELLIGENCE . 2001 ORIGINAL MOVIE POSTER vintage 24 YEARS OLD",
+            "position": 78129,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "AI - Artificial Intelligence (Poster + Slipcase) Blu-Ray",
+            "position": 83311,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 86823,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,3189 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 4,
+ "source_count": 77,
+ "pages": [
+  {
+   "url": "/autonomous-and-self-improving-ai-agents/",
+   "title": "What Autonomous AI Agents Can Really Do Today",
+   "description": "Autonomous AI agents are software systems that take a goal, plan and act over multiple steps, call tools, inspect results and revise with limited human...",
+   "word_count": 1838,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "What counts as an autonomous agent—and what does not"
+    },
+    {
+     "level": 2,
+     "text": "Orchestration: simple graphs often beat elaborate role-play"
+    },
+    {
+     "level": 2,
+     "text": "Coding agents: the clearest evidence, with caveats"
+    },
+    {
+     "level": 2,
+     "text": "Self-improvement: four loops and one hard requirement"
+    },
+    {
+     "level": 2,
+     "text": "Long-running autonomy: benchmarks expose the reliability gap"
+    },
+    {
+     "level": 2,
+     "text": "Safety: self-modification raises the bar"
+    },
+    {
+     "level": 2,
+     "text": "How to tell durable progress from a demo"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 72,
+   "unique_sources": 49,
+   "modality_counts": {
+    "statement": 56,
+    "inference": 5,
+    "reported_fact": 3,
+    "disputed": 1
+   }
+  },
+  {
+   "url": "/can-ai-coding-agents-really-fix-real/",
+   "title": "Can AI Coding Agents Really Fix Real Software Bugs?",
+   "description": "Benchmarks drawn from real GitHub issues show coding agents can close genuine bugs, but scores depend heavily on the scaffold around the model and the tests",
+   "word_count": 1490,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "How to tell whether a coding agent can fix your bug"
+    },
+    {
+     "level": 2,
+     "text": "What SWE-bench actually measures"
+    },
+    {
+     "level": 2,
+     "text": "Scaffolding moves the score more than the model"
+    },
+    {
+     "level": 2,
+     "text": "Where benchmark wins stop being deployable fixes"
+    },
+    {
+     "level": 2,
+     "text": "Where coding agents are worth using now"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 41,
+   "unique_sources": 21,
+   "modality_counts": {
+    "statement": 46,
+    "inference": 5,
+    "speculation": 2,
+    "reported_fact": 6
+   }
+  },
+  {
+   "url": "/long-running-ai-agents-fail-on-repeated/",
+   "title": "Why Long Running AI Agents Fail on the Tenth Try",
+   "description": "Agents that solve a task once often fail on the second or tenth attempt, and benchmarks that repeat trials expose a reliability gap that single-run scores hide.",
+   "word_count": 1466,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "A reliability checklist for long-running agents"
+    },
+    {
+     "level": 2,
+     "text": "What repeated-trial benchmarks actually show"
+    },
+    {
+     "level": 2,
+     "text": "Why the tenth attempt fails"
+    },
+    {
+     "level": 2,
+     "text": "Guardrails that change the odds"
+    },
+    {
+     "level": 2,
+     "text": "What the evidence does not show"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 56,
+   "unique_sources": 22,
+   "modality_counts": {
+    "statement": 72,
+    "inference": 8,
+    "reported_fact": 2,
+    "speculation": 1
+   }
+  },
+  {
+   "url": "/self-improvement/",
+   "title": "Self Improving AI Agents Still Need a Verifier They Cannot Fool",
+   "description": "Systems that rewrite their own prompts or code improve mainly where a reliable automated check exists, which is why narrow maths and game tasks show the",
+   "word_count": 1608,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "Four loops, four verification burdens"
+    },
+    {
+     "level": 2,
+     "text": "Where automated verifiers delivered results"
+    },
+    {
+     "level": 3,
+     "text": "AlphaEvolve and FunSearch: exact mathematical checks"
+    },
+    {
+     "level": 3,
+     "text": "Voyager and the Darwin Godel Machine: execution and tests"
+    },
+    {
+     "level": 2,
+     "text": "What breaks the loop: gaming, forgetting and tampering"
+    },
+    {
+     "level": 2,
+     "text": "A verifier checklist for self-improving agents"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 61,
+   "unique_sources": 26,
+   "modality_counts": {
+    "statement": 52,
+    "reported_fact": 7,
+    "inference": 3
+   }
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://arxiv.org/abs/2310.06770",
+   "label": "Jimenez et al., \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?,\" https://arxiv.org/abs/2310.06770 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 11
+  },
+  {
+   "href": "https://arxiv.org/abs/2505.22954",
+   "label": "Zhang et al., \"Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents,\" https://arxiv.org/abs/2505.22954 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 11
+  },
+  {
+   "href": "https://arxiv.org/abs/2407.01502",
+   "label": "Kapoor et al., \"AI Agents That Matter,\" https://arxiv.org/abs/2407.01502 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 10
+  },
+  {
+   "href": "https://www.anthropic.com/engineering/building-effective-agents",
+   "label": "Anthropic, \"Building effective agents,\" https://www.anthropic.com/engineering/building-effective-agents (accessed December 21, 2026",
+   "domain": "anthropic.com",
+   "cited_by": 9
+  },
+  {
+   "href": "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "label": "Anthropic, \"Claude Code best practices,\" https://www.anthropic.com/engineering/claude-code-best-practices (accessed December 21, 2026",
+   "domain": "anthropic.com",
+   "cited_by": 8
+  },
+  {
+   "href": "https://arxiv.org/abs/2406.12045",
+   "label": "Yao et al., \"tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains,\" https://arxiv.org/abs/2406.12045 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 8
+  },
+  {
+   "href": "https://arxiv.org/abs/2407.01489",
+   "label": "Xia et al., \"Agentless: Demystifying LLM-based Software Engineering Agents,\" https://arxiv.org/abs/2407.01489 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 6
+  },
+  {
+   "href": "https://arxiv.org/abs/2305.16291",
+   "label": "Wang et al., \"Voyager: An Open-Ended Embodied Agent with Large Language Models,\" https://arxiv.org/abs/2305.16291 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 6
+  },
+  {
+   "href": "https://github.com/jennyzzt/dgm",
+   "label": "Jenny Zhang, \"Darwin Godel Machine,\" https://github.com/jennyzzt/dgm (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 6
+  },
+  {
+   "href": "https://openai.com/index/introducing-swe-bench-verified/",
+   "label": "OpenAI, \"Introducing SWE-bench Verified,\" https://openai.com/index/introducing-swe-bench-verified/ (accessed December 21, 2026",
+   "domain": "openai.com",
+   "cited_by": 6
+  },
+  {
+   "href": "https://arxiv.org/abs/2303.11366",
+   "label": "Shinn et al., \"Reflexion: Language Agents with Verbal Reinforcement Learning,\" https://arxiv.org/abs/2303.11366 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 6
+  },
+  {
+   "href": "https://arxiv.org/abs/2405.15793",
+   "label": "Yang et al., \"SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering,\" https://arxiv.org/abs/2405.15793 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 5
+  },
+  {
+   "href": "https://www.swebench.com/",
+   "label": "SWE-bench leaderboard,\" https://www.swebench.com/ (accessed December 21, 2026",
+   "domain": "swebench.com",
+   "cited_by": 5
+  },
+  {
+   "href": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+   "label": "Google DeepMind, \"AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms,\" https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/ (accessed December 21, 2026",
+   "domain": "deepmind.google",
+   "cited_by": 5
+  },
+  {
+   "href": "https://arxiv.org/abs/2404.07972",
+   "label": "Xie et al., \"OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments,\" https://arxiv.org/abs/2404.07972 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 5
+  },
+  {
+   "href": "https://arxiv.org/abs/2307.13854",
+   "label": "Zhou et al., \"WebArena: A Realistic Web Environment for Building Autonomous Agents,\" https://arxiv.org/abs/2307.13854 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 5
+  },
+  {
+   "href": "https://www.nature.com/articles/s41586-023-06924-6",
+   "label": "Romera-Paredes et al., \"Mathematical discoveries from program search with large language models,\" Nature, https://www.nature.com/articles/s41586-023-06924-6 (accessed December 21, 2026",
+   "domain": "nature.com",
+   "cited_by": 5
+  },
+  {
+   "href": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+   "label": "OpenAI, \"A practical guide to building agents,\" https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf (accessed December 21, 2026",
+   "domain": "cdn.openai.com",
+   "cited_by": 4
+  },
+  {
+   "href": "https://arxiv.org/abs/2506.10943",
+   "label": "Zweiger et al., \"Self-Adapting Language Models,\" https://arxiv.org/abs/2506.10943 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://arxiv.org/abs/2311.12983",
+   "label": "Mialon et al., \"GAIA: A Benchmark for General AI Assistants,\" https://arxiv.org/abs/2311.12983 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/",
+   "label": "LangChain, \"Human-in-the-loop,\" https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/ (accessed December 21, 2026",
+   "domain": "langchain-ai.github.io",
+   "cited_by": 4
+  },
+  {
+   "href": "https://arxiv.org/abs/2407.16741",
+   "label": "Wang et al., \"OpenHands: An Open Platform for AI Software Developers as Generalist Agents,\" https://arxiv.org/abs/2407.16741 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://github.com/All-Hands-AI/OpenHands",
+   "label": "All-Hands-AI, \"OpenHands,\" https://github.com/All-Hands-AI/OpenHands (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 3
+  },
+  {
+   "href": "https://docs.anthropic.com/en/docs/claude-code/overview",
+   "label": "Anthropic, \"Claude Code overview,\" https://docs.anthropic.com/en/docs/claude-code/overview (accessed December 21, 2026",
+   "domain": "docs.anthropic.com",
+   "cited_by": 3
+  },
+  {
+   "href": "https://github.com/openai/codex",
+   "label": "OpenAI, \"Codex CLI,\" https://github.com/openai/codex (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 3
+  },
+  {
+   "href": "https://arxiv.org/abs/2310.02304",
+   "label": "Zelikman et al., \"STOP: Self-Taught Optimizer (Recursively Self-Improving Code Generation),\" https://arxiv.org/abs/2310.02304 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://arxiv.org/abs/2408.06292",
+   "label": "Lu et al., \"The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery,\" https://arxiv.org/abs/2408.06292 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://arxiv.org/abs/2504.08066",
+   "label": "Yamada et al., \"The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,\" https://arxiv.org/abs/2504.08066 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://genai.owasp.org/llm-top-10/",
+   "label": "OWASP GenAI Security Project, \"LLM Top 10,\" https://genai.owasp.org/llm-top-10/ (accessed December 21, 2026",
+   "domain": "genai.owasp.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.nist.gov/itl/ai-risk-management-framework",
+   "label": "National Institute of Standards and Technology, \"AI Risk Management Framework,\" https://www.nist.gov/itl/ai-risk-management-framework (accessed December 21, 2026",
+   "domain": "nist.gov",
+   "cited_by": 3
+  },
+  {
+   "href": "https://openai.com/index/faulty-reward-functions/",
+   "label": "OpenAI, \"Faulty Reward Functions in the Wild,\" https://openai.com/index/faulty-reward-functions/ (accessed December 21, 2026",
+   "domain": "openai.com",
+   "cited_by": 3
+  },
+  {
+   "href": "https://arxiv.org/abs/2308.03688",
+   "label": "Liu et al., \"AgentBench: Evaluating LLMs as Agents,\" https://arxiv.org/abs/2308.03688 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2308.11432",
+   "label": "Wang et al., \"A Survey on Large Language Model based Autonomous Agents,\" https://arxiv.org/abs/2308.11432 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://langchain-ai.github.io/langgraph/",
+   "label": "LangChain, \"LangGraph documentation,\" https://langchain-ai.github.io/langgraph/ (accessed December 21, 2026",
+   "domain": "langchain-ai.github.io",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2308.08155",
+   "label": "Wu et al., \"AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation,\" https://arxiv.org/abs/2308.08155 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://docs.crewai.com/",
+   "label": "CrewAI, \"CrewAI documentation,\" https://docs.crewai.com/ (accessed December 21, 2026",
+   "domain": "docs.crewai.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2308.00352",
+   "label": "Hong et al., \"MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework,\" https://arxiv.org/abs/2308.00352 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2307.07924",
+   "label": "Qian et al., \"ChatDev: Communicative Agents for Software Development,\" https://arxiv.org/abs/2307.07924 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://cognition.ai/blog/introducing-devin",
+   "label": "Cognition, \"Introducing Devin,\" https://cognition.ai/blog/introducing-devin (accessed December 21, 2026",
+   "domain": "cognition.ai",
+   "cited_by": 2
+  },
+  {
+   "href": "https://aider.chat/docs/benchmarks.html",
+   "label": "Aider, \"Polyglot Benchmarks,\" https://aider.chat/docs/benchmarks.html (accessed December 21, 2026",
+   "domain": "aider.chat",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2503.14499",
+   "label": "Kwa et al., \"Measuring AI Ability to Complete Long Tasks,\" https://arxiv.org/abs/2503.14499 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+   "label": "METR, \"Measuring AI Ability to Complete Long Tasks,\" https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/ (accessed December 21, 2026",
+   "domain": "metr.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2410.04444",
+   "label": "Yin et al., \"Godel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement,\" https://arxiv.org/abs/2410.04444 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://voyager.minedojo.org/",
+   "label": "Voyager project page,\" https://voyager.minedojo.org/ (accessed December 21, 2026",
+   "domain": "voyager.minedojo.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://github.com/princeton-nlp/SWE-bench",
+   "label": "SWE-bench evaluation harness\", https://github.com/princeton-nlp/SWE-bench (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://github.com/OpenAutoCoder/Agentless",
+   "label": "Agentless\", https://github.com/OpenAutoCoder/Agentless (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2504.11167",
+   "label": "Aleithan et al., \"SWE-Bench+: Enhanced Coding Benchmark for Real-World LLM Agents\", https://arxiv.org/abs/2504.11167 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2412.14161",
+   "label": "Xu et al., \"TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks,\" https://arxiv.org/abs/2412.14161 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2506.13131",
+   "label": "Novikov et al., \"AlphaEvolve: A coding agent for scientific and algorithmic discovery,\" https://arxiv.org/abs/2506.13131 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2203.14465",
+   "label": "Zelikman et al., \"STaR: Bootstrapping Reasoning With Reasoning,\" https://arxiv.org/abs/2203.14465 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.pnas.org/doi/10.1073/pnas.1611835114",
+   "label": "Kirkpatrick et al., \"Overcoming catastrophic forgetting in neural networks,\" PNAS, https://www.pnas.org/doi/10.1073/pnas.1611835114 (accessed December 21, 2026",
+   "domain": "pnas.org",
+   "cited_by": 2
+  },
+  {
+   "href": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+   "label": "Google DeepMind, \"Specification gaming: the flip side of AI ingenuity,\" https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/ (accessed December 21, 2026",
+   "domain": "deepmind.google",
+   "cited_by": 2
+  },
+  {
+   "href": "https://arxiv.org/abs/2210.03629",
+   "label": "Yao et al., \"ReAct: Synergizing Reasoning and Acting in Language Models,\" https://arxiv.org/abs/2210.03629 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://github.com/Significant-Gravitas/AutoGPT",
+   "label": "Significant-Gravitas, \"AutoGPT,\" https://github.com/Significant-Gravitas/AutoGPT (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://github.com/yoheinakajima/babyagi",
+   "label": "Yohei Nakajima, \"BabyAGI,\" https://github.com/yoheinakajima/babyagi (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://cognition.ai/blog/dont-build-multi-agents",
+   "label": "Cognition, \"Don't Build Multi-Agents,\" https://cognition.ai/blog/dont-build-multi-agents (accessed December 21, 2026",
+   "domain": "cognition.ai",
+   "cited_by": 1
+  },
+  {
+   "href": "https://arxiv.org/abs/2406.13352",
+   "label": "Debenedetti et al., \"AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents,\" https://arxiv.org/abs/2406.13352 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://arxiv.org/abs/2403.02691",
+   "label": "Zhan et al., \"InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents,\" https://arxiv.org/abs/2403.02691 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+   "label": "Anthropic, \"Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku,\" https://www.anthropic.com/news/3-5-models-and-computer-use (accessed December 21, 2026",
+   "domain": "anthropic.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://openai.com/index/computer-using-agent/",
+   "label": "OpenAI, \"Computer-Using Agent,\" https://openai.com/index/computer-using-agent/ (accessed December 21, 2026",
+   "domain": "openai.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://deepmind.google/technologies/project-mariner/",
+   "label": "Google DeepMind, \"Project Mariner,\" https://deepmind.google/technologies/project-mariner/ (accessed December 21, 2026",
+   "domain": "deepmind.google",
+   "cited_by": 1
+  },
+  {
+   "href": "https://github.com/princeton-nlp/SWE-bench/tree/main/docker",
+   "label": "SWE-bench Docker\", https://github.com/princeton-nlp/SWE-bench/tree/main/docker (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite",
+   "label": "SWE-bench Lite dataset\", https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite (accessed December 21, 2026",
+   "domain": "huggingface.co",
+   "cited_by": 1
+  },
+  {
+   "href": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified",
+   "label": "SWE-bench Verified dataset\", https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified (accessed December 21, 2026",
+   "domain": "huggingface.co",
+   "cited_by": 1
+  },
+  {
+   "href": "https://github.com/princeton-nlp/SWE-agent",
+   "label": "SWE-agent\", https://github.com/princeton-nlp/SWE-agent (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://arxiv.org/abs/2410.03859",
+   "label": "Yang et al., \"SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?\", https://arxiv.org/abs/2410.03859 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.answer.ai/posts/2024-09-12-devin.html",
+   "label": "Answer.AI, \"Thoughts on a Month with Devin\", https://www.answer.ai/posts/2024-09-12-devin.html (accessed December 21, 2026",
+   "domain": "answer.ai",
+   "cited_by": 1
+  },
+  {
+   "href": "https://github.com/sierra-research/tau-bench",
+   "label": "Sierra Research, \"τ-bench,\" https://github.com/sierra-research/tau-bench (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
+   "label": "GAIA dataset,\" https://huggingface.co/datasets/gaia-benchmark/GAIA (accessed December 21, 2026",
+   "domain": "huggingface.co",
+   "cited_by": 1
+  },
+  {
+   "href": "https://github.com/xlang-ai/OSWorld",
+   "label": "OSWorld,\" https://github.com/xlang-ai/OSWorld (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://webarena.dev/",
+   "label": "WebArena,\" https://webarena.dev/ (accessed December 21, 2026",
+   "domain": "webarena.dev",
+   "cited_by": 1
+  },
+  {
+   "href": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "label": "Anthropic, \"Effective context engineering for AI agents,\" https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents (accessed December 21, 2026",
+   "domain": "anthropic.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://arxiv.org/abs/2307.03172",
+   "label": "Liu et al., \"Lost in the Middle: How Language Models Use Long Contexts,\" https://arxiv.org/abs/2307.03172 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://github.com/noahshinn/reflexion",
+   "label": "Reflexion,\" https://github.com/noahshinn/reflexion (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://github.com/google-deepmind/funsearch",
+   "label": "FunSearch,\" https://github.com/google-deepmind/funsearch (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://github.com/MineDojo/Voyager",
+   "label": "Voyager,\" https://github.com/MineDojo/Voyager (accessed December 21, 2026",
+   "domain": "github.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://arxiv.org/abs/cs/0309048",
+   "label": "Schmidhuber, \"Gödel Machines: Fully Self-Referential Optimal Universal Self-Improvers,\" https://arxiv.org/abs/cs/0309048 (accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 1
+  }
+ ],
+ "claims": [
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "Anthropic distinguishes fixed workflows, where the path is written in advance, from agents that dynamically direct their own process and tool use. OpenAI's practical guide describes the same building blocks—model, instructions, tools and memory—while treating autonomy as something granted in degrees rather than switched on. The ReAct pattern, which interleaves reasoning with tool actions, became an early template for this loop.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.anthropic.com/engineering/building-effective-agents",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Building effective agents,\" https://www.anthropic.com/engineering/building-effective-agents (accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+     "domain": "cdn.openai.com",
+     "label": "OpenAI, \"A practical guide to building agents,\" https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf (accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2210.03629",
+     "domain": "arxiv.org",
+     "label": "Yao et al., \"ReAct: Synergizing Reasoning and Acting in Language Models,\" https://arxiv.org/abs/2210.03629 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "AutoGPT and BabyAGI made the idea vivid in 2023: give a model a goal, let it decompose the work, call tools and keep going. Their demonstrations were influential, but they also exposed the core weakness.",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://github.com/Significant-Gravitas/AutoGPT",
+     "domain": "github.com",
+     "label": "Significant-Gravitas, \"AutoGPT,\" https://github.com/Significant-Gravitas/AutoGPT (accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://github.com/yoheinakajima/babyagi",
+     "domain": "github.com",
+     "label": "Yohei Nakajima, \"BabyAGI,\" https://github.com/yoheinakajima/babyagi (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "In AgentBench, an early evaluation of language models acting as agents, systems performed far below human levels across several environments. The lesson was not that agents were useless; it was that a plausible-looking loop is not the same as reliable work.",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2308.03688",
+     "domain": "arxiv.org",
+     "label": "Liu et al., \"AgentBench: Evaluating LLMs as Agents,\" https://arxiv.org/abs/2308.03688 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "The most useful distinction is between changing the context—adding memory or feedback—and changing the system itself, whether by rewriting code or updating model weights.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://arxiv.org/abs/2308.11432",
+     "domain": "arxiv.org",
+     "label": "Wang et al., \"A Survey on Large Language Model based Autonomous Agents,\" https://arxiv.org/abs/2308.11432 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "LangGraph models an agent workflow as a graph with shared state, checkpoints and human-approval points. AutoGen organises work as conversations among multiple agents, while CrewAI supplies role-based crews and task delegation. MetaGPT and ChatDev push further into simulated software teams, with role prompts and standard operating procedures.",
+   "modality": "statement",
+   "markers": [
+    8,
+    9,
+    11,
+    12,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://langchain-ai.github.io/langgraph/",
+     "domain": "langchain-ai.github.io",
+     "label": "LangChain, \"LangGraph documentation,\" https://langchain-ai.github.io/langgraph/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://arxiv.org/abs/2308.08155",
+     "domain": "arxiv.org",
+     "label": "Wu et al., \"AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation,\" https://arxiv.org/abs/2308.08155 (accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://docs.crewai.com/",
+     "domain": "docs.crewai.com",
+     "label": "CrewAI, \"CrewAI documentation,\" https://docs.crewai.com/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://arxiv.org/abs/2308.00352",
+     "domain": "arxiv.org",
+     "label": "Hong et al., \"MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework,\" https://arxiv.org/abs/2308.00352 (accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://arxiv.org/abs/2307.07924",
+     "domain": "arxiv.org",
+     "label": "Qian et al., \"ChatDev: Communicative Agents for Software Development,\" https://arxiv.org/abs/2307.07924 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "Both Anthropic and OpenAI recommend starting with the simplest pattern that works, and adding multi-agent complexity only when the task clearly benefits. Cognition's argument against multi-agent systems makes the practical objection sharper: workers that cannot see the same evolving context can make conflicting decisions, and coordination overhead can exceed the value of parallelism.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.anthropic.com/engineering/building-effective-agents",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Building effective agents,\" https://www.anthropic.com/engineering/building-effective-agents (accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+     "domain": "cdn.openai.com",
+     "label": "OpenAI, \"A practical guide to building agents,\" https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf (accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://cognition.ai/blog/dont-build-multi-agents",
+     "domain": "cognition.ai",
+     "label": "Cognition, \"Don't Build Multi-Agents,\" https://cognition.ai/blog/dont-build-multi-agents (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "It has been competitive with more elaborate software agents at lower cost. The point is not that agents never work; it is that an explicit, narrow pipeline can outperform an open-ended loop when the task has a fixed shape.",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://arxiv.org/abs/2407.01489",
+     "domain": "arxiv.org",
+     "label": "Xia et al., \"Agentless: Demystifying LLM-based Software Engineering Agents,\" https://arxiv.org/abs/2407.01489 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "Orchestration libraries: LangGraph, AutoGen and CrewAI provide graph state, agent messaging and task routing. Coding-agent platforms: SWE-agent and OpenHands provide tools for repository navigation, editing, test execution and sandboxed work. Research prototypes: MetaGPT, ChatDev, Voyager and the Darwin Godel Machine test role-play, skill libraries and self-modification.",
+   "modality": "statement",
+   "markers": [
+    8,
+    9,
+    11,
+    12,
+    13,
+    19,
+    20,
+    21,
+    30,
+    38
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://langchain-ai.github.io/langgraph/",
+     "domain": "langchain-ai.github.io",
+     "label": "LangChain, \"LangGraph documentation,\" https://langchain-ai.github.io/langgraph/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://arxiv.org/abs/2308.08155",
+     "domain": "arxiv.org",
+     "label": "Wu et al., \"AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation,\" https://arxiv.org/abs/2308.08155 (accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://docs.crewai.com/",
+     "domain": "docs.crewai.com",
+     "label": "CrewAI, \"CrewAI documentation,\" https://docs.crewai.com/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://arxiv.org/abs/2308.00352",
+     "domain": "arxiv.org",
+     "label": "Hong et al., \"MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework,\" https://arxiv.org/abs/2308.00352 (accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://arxiv.org/abs/2307.07924",
+     "domain": "arxiv.org",
+     "label": "Qian et al., \"ChatDev: Communicative Agents for Software Development,\" https://arxiv.org/abs/2307.07924 (accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://arxiv.org/abs/2405.15793",
+     "domain": "arxiv.org",
+     "label": "Yang et al., \"SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering,\" https://arxiv.org/abs/2405.15793 (accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://arxiv.org/abs/2407.16741",
+     "domain": "arxiv.org",
+     "label": "Wang et al., \"OpenHands: An Open Platform for AI Software Developers as Generalist Agents,\" https://arxiv.org/abs/2407.16741 (accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://github.com/All-Hands-AI/OpenHands",
+     "domain": "github.com",
+     "label": "All-Hands-AI, \"OpenHands,\" https://github.com/All-Hands-AI/OpenHands (accessed December 21, 2026"
+    },
+    {
+     "marker": 30,
+     "href": "https://arxiv.org/abs/2305.16291",
+     "domain": "arxiv.org",
+     "label": "Wang et al., \"Voyager: An Open-Ended Embodied Agent with Large Language Models,\" https://arxiv.org/abs/2305.16291 (accessed December 21, 2026"
+    },
+    {
+     "marker": 38,
+     "href": "https://github.com/jennyzzt/dgm",
+     "domain": "github.com",
+     "label": "Jenny Zhang, \"Darwin Godel Machine,\" https://github.com/jennyzzt/dgm (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "SWE-bench asks a model to resolve real GitHub issues, and SWE-bench Verified is a 500-task human-validated subset intended to reduce underspecified problems. The public leaderboard is a moving target because model and scaffold improvements arrive together.",
+   "modality": "statement",
+   "markers": [
+    16,
+    17,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 16,
+     "href": "https://arxiv.org/abs/2310.06770",
+     "domain": "arxiv.org",
+     "label": "Jimenez et al., \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?,\" https://arxiv.org/abs/2310.06770 (accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://openai.com/index/introducing-swe-bench-verified/",
+     "domain": "openai.com",
+     "label": "OpenAI, \"Introducing SWE-bench Verified,\" https://openai.com/index/introducing-swe-bench-verified/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://www.swebench.com/",
+     "domain": "swebench.com",
+     "label": "SWE-bench leaderboard,\" https://www.swebench.com/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "SWE-agent introduced an agent-computer interface designed around how a model reads and edits code, rather than treating the repository as a pile of text. OpenHands, formerly OpenDevin, turned similar ideas into an open platform for software-development agents. Devin was launched in March 2024 as an autonomous software engineer, and its promotion set expectations for the category. By mid-2025, Claude Code and OpenAI's Codex CLI had made terminal-based coding agents familiar, generally with explicit approval steps before commands or edits are applied. Aider's polyglot benchmark adds a useful check across languages rather than one repository ecosystem.",
+   "modality": "statement",
+   "markers": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "refs": [
+    {
+     "marker": 19,
+     "href": "https://arxiv.org/abs/2405.15793",
+     "domain": "arxiv.org",
+     "label": "Yang et al., \"SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering,\" https://arxiv.org/abs/2405.15793 (accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://arxiv.org/abs/2407.16741",
+     "domain": "arxiv.org",
+     "label": "Wang et al., \"OpenHands: An Open Platform for AI Software Developers as Generalist Agents,\" https://arxiv.org/abs/2407.16741 (accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://github.com/All-Hands-AI/OpenHands",
+     "domain": "github.com",
+     "label": "All-Hands-AI, \"OpenHands,\" https://github.com/All-Hands-AI/OpenHands (accessed December 21, 2026"
+    },
+    {
+     "marker": 22,
+     "href": "https://cognition.ai/blog/introducing-devin",
+     "domain": "cognition.ai",
+     "label": "Cognition, \"Introducing Devin,\" https://cognition.ai/blog/introducing-devin (accessed December 21, 2026"
+    },
+    {
+     "marker": 23,
+     "href": "https://docs.anthropic.com/en/docs/claude-code/overview",
+     "domain": "docs.anthropic.com",
+     "label": "Anthropic, \"Claude Code overview,\" https://docs.anthropic.com/en/docs/claude-code/overview (accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://github.com/openai/codex",
+     "domain": "github.com",
+     "label": "OpenAI, \"Codex CLI,\" https://github.com/openai/codex (accessed December 21, 2026"
+    },
+    {
+     "marker": 25,
+     "href": "https://www.anthropic.com/engineering/claude-code-best-practices",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Claude Code best practices,\" https://www.anthropic.com/engineering/claude-code-best-practices (accessed December 21, 2026"
+    },
+    {
+     "marker": 26,
+     "href": "https://aider.chat/docs/benchmarks.html",
+     "domain": "aider.chat",
+     "label": "Aider, \"Polyglot Benchmarks,\" https://aider.chat/docs/benchmarks.html (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "Simple baselines such as Agentless show that much of the gain can come from a disciplined repair pipeline rather than from open-ended autonomy. It is also important not to confuse a solved issue with a deployable change: tests may pass while the patch is brittle, undocumented or insecure.",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://arxiv.org/abs/2407.01489",
+     "domain": "arxiv.org",
+     "label": "Xia et al., \"Agentless: Demystifying LLM-based Software Engineering Agents,\" https://arxiv.org/abs/2407.01489 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "It estimated that the task length at which frontier models succeed half the time has been doubling roughly every seven months since 2019, using a suite of software and research tasks. That is an empirical regularity, not a timetable for full autonomy.",
+   "modality": "inference",
+   "markers": [
+    27,
+    28
+   ],
+   "refs": [
+    {
+     "marker": 27,
+     "href": "https://arxiv.org/abs/2503.14499",
+     "domain": "arxiv.org",
+     "label": "Kwa et al., \"Measuring AI Ability to Complete Long Tasks,\" https://arxiv.org/abs/2503.14499 (accessed December 21, 2026"
+    },
+    {
+     "marker": 28,
+     "href": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+     "domain": "metr.org",
+     "label": "METR, \"Measuring AI Ability to Complete Long Tasks,\" https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "Reflexion lets an agent store verbal self-feedback and use it on a later attempt. This is cheap and reversible, but it changes context, not capability.",
+   "modality": "statement",
+   "markers": [
+    34
+   ],
+   "refs": [
+    {
+     "marker": 34,
+     "href": "https://arxiv.org/abs/2303.11366",
+     "domain": "arxiv.org",
+     "label": "Shinn et al., \"Reflexion: Language Agents with Verbal Reinforcement Learning,\" https://arxiv.org/abs/2303.11366 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "STOP uses a language model to propose improvements to its own scaffolding, then keeps candidates that score better. Godel Agent explores recursive self-modification of an agent's code. Self-modifying code agents.",
+   "modality": "statement",
+   "markers": [
+    35,
+    36
+   ],
+   "refs": [
+    {
+     "marker": 35,
+     "href": "https://arxiv.org/abs/2310.02304",
+     "domain": "arxiv.org",
+     "label": "Zelikman et al., \"STOP: Self-Taught Optimizer (Recursively Self-Improving Code Generation),\" https://arxiv.org/abs/2310.02304 (accessed December 21, 2026"
+    },
+    {
+     "marker": 36,
+     "href": "https://arxiv.org/abs/2410.04444",
+     "domain": "arxiv.org",
+     "label": "Yin et al., \"Godel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement,\" https://arxiv.org/abs/2410.04444 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "It reports improving from 20.0% to 50.0% on SWE-bench Verified and from 14.2% to 30.7% on Polyglot after 80 iterations. Those are self-reported results from a sandboxed research system, not evidence of uncontrolled recursive self-improvement. Weight updates.",
+   "modality": "reported_fact",
+   "markers": [
+    37,
+    38
+   ],
+   "refs": [
+    {
+     "marker": 37,
+     "href": "https://arxiv.org/abs/2505.22954",
+     "domain": "arxiv.org",
+     "label": "Zhang et al., \"Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents,\" https://arxiv.org/abs/2505.22954 (accessed December 21, 2026"
+    },
+    {
+     "marker": 38,
+     "href": "https://github.com/jennyzzt/dgm",
+     "domain": "github.com",
+     "label": "Jenny Zhang, \"Darwin Godel Machine,\" https://github.com/jennyzzt/dgm (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "Early results are promising on narrow knowledge and tool-use tasks, but catastrophic forgetting, verification and reward hacking remain open problems.",
+   "modality": "statement",
+   "markers": [
+    39
+   ],
+   "refs": [
+    {
+     "marker": 39,
+     "href": "https://arxiv.org/abs/2506.10943",
+     "domain": "arxiv.org",
+     "label": "Zweiger et al., \"Self-Adapting Language Models,\" https://arxiv.org/abs/2506.10943 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "AlphaEvolve is the clearest demonstration: it pairs Gemini models with automated evaluators to search over code, and it reported finding a 48-multiplication algorithm for multiplying 4×4 complex matrices, improving on Strassen's 49, as well as better data-centre scheduling that recovered 0.7% of Google's global compute resources. That is a genuine search result in a narrow, checkable domain.",
+   "modality": "reported_fact",
+   "markers": [
+    29
+   ],
+   "refs": [
+    {
+     "marker": 29,
+     "href": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+     "domain": "deepmind.google",
+     "label": "Google DeepMind, \"AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms,\" https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "The paper reports 3.3 times more unique items, 2.3 times longer exploration distances and a 15.3 times faster tech-tree milestone than prior baselines. The skills are code that can be rerun and checked, which is why the loop compounds.",
+   "modality": "statement",
+   "markers": [
+    30,
+    31
+   ],
+   "refs": [
+    {
+     "marker": 30,
+     "href": "https://arxiv.org/abs/2305.16291",
+     "domain": "arxiv.org",
+     "label": "Wang et al., \"Voyager: An Open-Ended Embodied Agent with Large Language Models,\" https://arxiv.org/abs/2305.16291 (accessed December 21, 2026"
+    },
+    {
+     "marker": 31,
+     "href": "https://voyager.minedojo.org/",
+     "domain": "voyager.minedojo.org",
+     "label": "Voyager project page,\" https://voyager.minedojo.org/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "The AI Scientist and AI Scientist-v2 extend the idea to automated research: generating ideas, writing experimental code, running experiments and producing papers, with the second version adding agentic tree search. These systems are useful evidence that a closed experimentation loop is technically possible.",
+   "modality": "statement",
+   "markers": [
+    32,
+    33
+   ],
+   "refs": [
+    {
+     "marker": 32,
+     "href": "https://arxiv.org/abs/2408.06292",
+     "domain": "arxiv.org",
+     "label": "Lu et al., \"The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery,\" https://arxiv.org/abs/2408.06292 (accessed December 21, 2026"
+    },
+    {
+     "marker": 33,
+     "href": "https://arxiv.org/abs/2504.08066",
+     "domain": "arxiv.org",
+     "label": "Yamada et al., \"The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,\" https://arxiv.org/abs/2504.08066 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "GAIA, a benchmark for general assistants that require browsing, reasoning and tool use, reported human performance around 92% at publication versus 15% for GPT-4 with plugins. OSWorld, which tests agents in real computer environments, reported human success around 72% versus 12% for the best model at publication. WebArena's launch results also showed a large gap between agents and people on realistic web tasks. These are launch-era figures and frontier systems have improved, but the direction is clear: agents are much better at bounded tasks than at the messy, multi-step work that people associate with autonomy.",
+   "modality": "reported_fact",
+   "markers": [
+    40,
+    41,
+    42
+   ],
+   "refs": [
+    {
+     "marker": 40,
+     "href": "https://arxiv.org/abs/2311.12983",
+     "domain": "arxiv.org",
+     "label": "Mialon et al., \"GAIA: A Benchmark for General AI Assistants,\" https://arxiv.org/abs/2311.12983 (accessed December 21, 2026"
+    },
+    {
+     "marker": 41,
+     "href": "https://arxiv.org/abs/2404.07972",
+     "domain": "arxiv.org",
+     "label": "Xie et al., \"OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments,\" https://arxiv.org/abs/2404.07972 (accessed December 21, 2026"
+    },
+    {
+     "marker": 42,
+     "href": "https://arxiv.org/abs/2307.13854",
+     "domain": "arxiv.org",
+     "label": "Zhou et al., \"WebArena: A Realistic Web Environment for Building Autonomous Agents,\" https://arxiv.org/abs/2307.13854 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "It evaluates tool-using agents in customer-service domains and reports pass^k, the probability that an agent succeeds on all k repeated trials. A model that solves a task once but fails unpredictably on the third or eighth attempt is not a reliable worker.",
+   "modality": "statement",
+   "markers": [
+    43
+   ],
+   "refs": [
+    {
+     "marker": 43,
+     "href": "https://arxiv.org/abs/2406.12045",
+     "domain": "arxiv.org",
+     "label": "Yao et al., \"tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains,\" https://arxiv.org/abs/2406.12045 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "Long-running workflows fail through ordinary mechanisms: compounding small errors, context drift, stale memory, inconsistent tool results and the absence of a strong check on intermediate work. Benchmarks remain shorter and more sandboxed than most production environments.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.anthropic.com/engineering/building-effective-agents",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Building effective agents,\" https://www.anthropic.com/engineering/building-effective-agents (accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://arxiv.org/abs/2308.11432",
+     "domain": "arxiv.org",
+     "label": "Wang et al., \"A Survey on Large Language Model based Autonomous Agents,\" https://arxiv.org/abs/2308.11432 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "OWASP's LLM Top 10 lists prompt injection as a leading risk, and agent benchmarks such as AgentDojo and InjecAgent show how instructions hidden in web pages, emails or tool outputs can redirect an agent's behaviour. An agent that can read email, browse the web and call APIs is exposed to untrusted text at every step.",
+   "modality": "statement",
+   "markers": [
+    44,
+    45,
+    46
+   ],
+   "refs": [
+    {
+     "marker": 44,
+     "href": "https://genai.owasp.org/llm-top-10/",
+     "domain": "genai.owasp.org",
+     "label": "OWASP GenAI Security Project, \"LLM Top 10,\" https://genai.owasp.org/llm-top-10/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 45,
+     "href": "https://arxiv.org/abs/2406.13352",
+     "domain": "arxiv.org",
+     "label": "Debenedetti et al., \"AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents,\" https://arxiv.org/abs/2406.13352 (accessed December 21, 2026"
+    },
+    {
+     "marker": 46,
+     "href": "https://arxiv.org/abs/2403.02691",
+     "domain": "arxiv.org",
+     "label": "Zhan et al., \"InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents,\" https://arxiv.org/abs/2403.02691 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "The Darwin Godel Machine's own design uses sandboxing and an archive rather than open deployment. NIST's AI Risk Management Framework provides a general governance structure for mapping, measuring and managing these risks, but the operational controls are specific: least-privilege tool access, container isolation, network egress rules, secret separation, approval gates before payments or deployments, versioned artefacts, immutable logs, independent evaluation and a reliable kill switch. Human oversight is most useful when it is attached to concrete decisions—approving a patch, a purchase or a production change—rather than as a vague promise to monitor the agent.",
+   "modality": "statement",
+   "markers": [
+    25,
+    37,
+    38,
+    47
+   ],
+   "refs": [
+    {
+     "marker": 25,
+     "href": "https://www.anthropic.com/engineering/claude-code-best-practices",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Claude Code best practices,\" https://www.anthropic.com/engineering/claude-code-best-practices (accessed December 21, 2026"
+    },
+    {
+     "marker": 37,
+     "href": "https://arxiv.org/abs/2505.22954",
+     "domain": "arxiv.org",
+     "label": "Zhang et al., \"Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents,\" https://arxiv.org/abs/2505.22954 (accessed December 21, 2026"
+    },
+    {
+     "marker": 38,
+     "href": "https://github.com/jennyzzt/dgm",
+     "domain": "github.com",
+     "label": "Jenny Zhang, \"Darwin Godel Machine,\" https://github.com/jennyzzt/dgm (accessed December 21, 2026"
+    },
+    {
+     "marker": 47,
+     "href": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "domain": "nist.gov",
+     "label": "National Institute of Standards and Technology, \"AI Risk Management Framework,\" https://www.nist.gov/itl/ai-risk-management-framework (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/autonomous-and-self-improving-ai-agents/",
+   "text": "The recent product wave has made agents more tangible: Claude computer use, OpenAI's Computer-Using Agent and Google's Project Mariner all let models operate a browser or desktop through screenshots and actions. Terminal-based coding agents have become practical tools for developers. These are real capabilities, but they are narrowly scoped and still benefit from human supervision.",
+   "modality": "statement",
+   "markers": [
+    23,
+    24,
+    48,
+    49,
+    50
+   ],
+   "refs": [
+    {
+     "marker": 23,
+     "href": "https://docs.anthropic.com/en/docs/claude-code/overview",
+     "domain": "docs.anthropic.com",
+     "label": "Anthropic, \"Claude Code overview,\" https://docs.anthropic.com/en/docs/claude-code/overview (accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://github.com/openai/codex",
+     "domain": "github.com",
+     "label": "OpenAI, \"Codex CLI,\" https://github.com/openai/codex (accessed December 21, 2026"
+    },
+    {
+     "marker": 48,
+     "href": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Introducing computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku,\" https://www.anthropic.com/news/3-5-models-and-computer-use (accessed December 21, 2026"
+    },
+    {
+     "marker": 49,
+     "href": "https://openai.com/index/computer-using-agent/",
+     "domain": "openai.com",
+     "label": "OpenAI, \"Computer-Using Agent,\" https://openai.com/index/computer-using-agent/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 50,
+     "href": "https://deepmind.google/technologies/project-mariner/",
+     "domain": "deepmind.google",
+     "label": "Google DeepMind, \"Project Mariner,\" https://deepmind.google/technologies/project-mariner/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "But \"resolved\" means a submitted patch made hidden tests pass, not that the change is safe, minimal or maintainable. That gap matters because leaderboard scores are often presented as proof of autonomous software engineering.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2310.06770",
+     "domain": "arxiv.org",
+     "label": "Jimenez et al., \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\", https://arxiv.org/abs/2310.06770 (accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.swebench.com/",
+     "domain": "swebench.com",
+     "label": "SWE-bench leaderboard\", https://www.swebench.com/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://openai.com/index/introducing-swe-bench-verified/",
+     "domain": "openai.com",
+     "label": "OpenAI, \"Introducing SWE-bench Verified\", https://openai.com/index/introducing-swe-bench-verified/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "SWE-bench uses this fail-to-pass logic, and Agentless's validation stage depends on the same idea: without an oracle, the agent cannot distinguish a correct patch from a plausible one. Pin the repository state and expose the real toolchain.",
+   "modality": "statement",
+   "markers": [
+    1,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2310.06770",
+     "domain": "arxiv.org",
+     "label": "Jimenez et al., \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\", https://arxiv.org/abs/2310.06770 (accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://arxiv.org/abs/2407.01489",
+     "domain": "arxiv.org",
+     "label": "Xia et al., \"Agentless: Demystifying LLM-based Software Engineering Agents\", https://arxiv.org/abs/2407.01489 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "SWE-agent's central lesson is that the interface to the repository matters as much as the model. Withhold the hidden tests and the known fix.",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://arxiv.org/abs/2405.15793",
+     "domain": "arxiv.org",
+     "label": "Yang et al., \"SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering\", https://arxiv.org/abs/2405.15793 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "The benchmark's value comes from applying a separate test patch after the agent has submitted its change. Run the full suite, not only the new test.",
+   "modality": "statement",
+   "markers": [
+    1,
+    17
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2310.06770",
+     "domain": "arxiv.org",
+     "label": "Jimenez et al., \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\", https://arxiv.org/abs/2310.06770 (accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://github.com/princeton-nlp/SWE-bench",
+     "domain": "github.com",
+     "label": "SWE-bench evaluation harness\", https://github.com/princeton-nlp/SWE-bench (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "SWE-bench therefore checks both fail-to-pass tests and pass-to-pass tests. Record resolved rate, cost and human review time.",
+   "modality": "inference",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2310.06770",
+     "domain": "arxiv.org",
+     "label": "Jimenez et al., \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\", https://arxiv.org/abs/2310.06770 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "Agentless reported 27.33% on SWE-bench Lite at about $0.34 per issue, which is a useful reminder that cost belongs in the comparison. Treat the diff as untrusted code.",
+   "modality": "inference",
+   "markers": [
+    9,
+    10
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://arxiv.org/abs/2407.01489",
+     "domain": "arxiv.org",
+     "label": "Xia et al., \"Agentless: Demystifying LLM-based Software Engineering Agents\", https://arxiv.org/abs/2407.01489 (accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://github.com/OpenAutoCoder/Agentless",
+     "domain": "github.com",
+     "label": "Agentless\", https://github.com/OpenAutoCoder/Agentless (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "Passing tests is evidence, not approval.",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://www.anthropic.com/engineering/claude-code-best-practices",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Claude Code best practices\", https://www.anthropic.com/engineering/claude-code-best-practices (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "The original release contained 2,294 task instances drawn from 12 popular Python repositories; each instance pairs an issue description with a base commit and a test patch. The agent receives the issue and repository, produces a patch, and the evaluation harness applies that patch and the hidden test patch, then checks that specified tests change from fail to pass while other tests continue to pass. Evaluation runs in isolated containers to reduce environmental drift.",
+   "modality": "statement",
+   "markers": [
+    1,
+    17,
+    21
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2310.06770",
+     "domain": "arxiv.org",
+     "label": "Jimenez et al., \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\", https://arxiv.org/abs/2310.06770 (accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://github.com/princeton-nlp/SWE-bench",
+     "domain": "github.com",
+     "label": "SWE-bench evaluation harness\", https://github.com/princeton-nlp/SWE-bench (accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://github.com/princeton-nlp/SWE-bench/tree/main/docker",
+     "domain": "github.com",
+     "label": "SWE-bench Docker\", https://github.com/princeton-nlp/SWE-bench/tree/main/docker (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "At publication, the strongest model resolved 1.96% of SWE-bench tasks. The benchmark authors also released SWE-bench Lite, a 300-task subset intended for cheaper evaluation.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2310.06770",
+     "domain": "arxiv.org",
+     "label": "Jimenez et al., \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\", https://arxiv.org/abs/2310.06770 (accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite",
+     "domain": "huggingface.co",
+     "label": "SWE-bench Lite dataset\", https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "The remaining 500 tasks form the Verified subset. At launch, GPT-4o resolved 33.2% and Claude 3.5 Sonnet resolved 49.0% of Verified tasks. The public leaderboard has since moved well beyond those figures, with top systems resolving a majority of the subset, but it remains a moving target that mixes different models and scaffolds.",
+   "modality": "statement",
+   "markers": [
+    2,
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.swebench.com/",
+     "domain": "swebench.com",
+     "label": "SWE-bench leaderboard\", https://www.swebench.com/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://openai.com/index/introducing-swe-bench-verified/",
+     "domain": "openai.com",
+     "label": "OpenAI, \"Introducing SWE-bench Verified\", https://openai.com/index/introducing-swe-bench-verified/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified",
+     "domain": "huggingface.co",
+     "label": "SWE-bench Verified dataset\", https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "With GPT-4 Turbo it reported a 12.47% resolution rate on SWE-bench and 18.11% on SWE-bench Lite. OpenHands, formerly OpenDevin, packaged similar capabilities into an open platform with a sandboxed shell, editor and browser. Terminal-based tools such as Claude Code and OpenAI's Codex CLI have since made the pattern familiar to working developers, typically with approval steps before commands or edits are applied.",
+   "modality": "reported_fact",
+   "markers": [
+    5,
+    6,
+    7,
+    8,
+    13,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://arxiv.org/abs/2405.15793",
+     "domain": "arxiv.org",
+     "label": "Yang et al., \"SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering\", https://arxiv.org/abs/2405.15793 (accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://github.com/princeton-nlp/SWE-agent",
+     "domain": "github.com",
+     "label": "SWE-agent\", https://github.com/princeton-nlp/SWE-agent (accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2407.16741",
+     "domain": "arxiv.org",
+     "label": "Wang et al., \"OpenHands: An Open Platform for AI Software Developers as Generalist Agents\", https://arxiv.org/abs/2407.16741 (accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://github.com/All-Hands-AI/OpenHands",
+     "domain": "github.com",
+     "label": "OpenHands\", https://github.com/All-Hands-AI/OpenHands (accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://docs.anthropic.com/en/docs/claude-code/overview",
+     "domain": "docs.anthropic.com",
+     "label": "Anthropic, \"Claude Code overview\", https://docs.anthropic.com/en/docs/claude-code/overview (accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://github.com/openai/codex",
+     "domain": "github.com",
+     "label": "OpenAI, \"Codex CLI\", https://github.com/openai/codex (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "It reported 27.33% on SWE-bench Lite at roughly $0.34 per issue, competitive with more elaborate agents at lower cost. That result does not prove open-ended agents are useless.",
+   "modality": "inference",
+   "markers": [
+    9,
+    10
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://arxiv.org/abs/2407.01489",
+     "domain": "arxiv.org",
+     "label": "Xia et al., \"Agentless: Demystifying LLM-based Software Engineering Agents\", https://arxiv.org/abs/2407.01489 (accessed December 21, 2026"
+    },
+    {
+     "marker": 10,
+     "href": "https://github.com/OpenAutoCoder/Agentless",
+     "domain": "github.com",
+     "label": "Agentless\", https://github.com/OpenAutoCoder/Agentless (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "The evaluation oracle is only as good as the tests it runs. Underspecified issues.",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": [
+    {
+     "marker": 16,
+     "href": "https://arxiv.org/abs/2504.11167",
+     "domain": "arxiv.org",
+     "label": "Aleithan et al., \"SWE-Bench+: Enhanced Coding Benchmark for Real-World LLM Agents\", https://arxiv.org/abs/2504.11167 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "OpenAI's review is the clearest evidence: 61.1% of sampled original tasks were rejected by professional developers, often because the problem statement did not define a fair target. If a human cannot tell what the right fix is, the model is being scored on guessing hidden intent.",
+   "modality": "statement",
+   "markers": [
+    3
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://openai.com/index/introducing-swe-bench-verified/",
+     "domain": "openai.com",
+     "label": "OpenAI, \"Introducing SWE-bench Verified\", https://openai.com/index/introducing-swe-bench-verified/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "That creates a live risk that some tasks or solutions appeared in training data, and it makes independent private-repository evaluation more valuable than another public leaderboard entry. A narrow language and task distribution.",
+   "modality": "statement",
+   "markers": [
+    16
+   ],
+   "refs": [
+    {
+     "marker": 16,
+     "href": "https://arxiv.org/abs/2504.11167",
+     "domain": "arxiv.org",
+     "label": "Aleithan et al., \"SWE-Bench+: Enhanced Coding Benchmark for Real-World LLM Agents\", https://arxiv.org/abs/2504.11167 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "SWE-bench Multimodal, which adds issues with visual elements, reports much lower resolution rates than the text-only benchmark. Aider's polyglot benchmark spans 225 hard Exercism exercises in six languages, but those are coding exercises, not real repository bugs. Neither result supports a blanket claim about arbitrary production repositories.",
+   "modality": "inference",
+   "markers": [
+    11,
+    19
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://aider.chat/docs/benchmarks.html",
+     "domain": "aider.chat",
+     "label": "Aider, \"Polyglot Benchmarks\", https://aider.chat/docs/benchmarks.html (accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://arxiv.org/abs/2410.03859",
+     "domain": "arxiv.org",
+     "label": "Yang et al., \"SWE-bench Multimodal: Do AI Systems Generalize to Visual Software Domains?\", https://arxiv.org/abs/2410.03859 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "Human review remains part of the workflow, and Anthropic's own coding-agent guidance treats review and test execution as essential rather than optional. Launch claims age badly.",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://www.anthropic.com/engineering/claude-code-best-practices",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Claude Code best practices\", https://www.anthropic.com/engineering/claude-code-best-practices (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "Devin was introduced in March 2024 as the first AI software engineer. An independent month-long trial reported that it solved only a small minority of 20 real tasks and often required detailed guidance, which is a useful corrective to promotional demos.",
+   "modality": "reported_fact",
+   "markers": [
+    12,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://cognition.ai/blog/introducing-devin",
+     "domain": "cognition.ai",
+     "label": "Cognition, \"Introducing Devin\", https://cognition.ai/blog/introducing-devin (accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://www.answer.ai/posts/2024-09-12-devin.html",
+     "domain": "answer.ai",
+     "label": "Answer.AI, \"Thoughts on a Month with Devin\", https://www.answer.ai/posts/2024-09-12-devin.html (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/can-ai-coding-agents-really-fix-real/",
+   "text": "That matches what the strongest open-source scaffolds do, and it is the main reason the realistic description of the field is supervised assistance on well-specified work rather than autonomous bug fixing.",
+   "modality": "statement",
+   "markers": [
+    5,
+    9,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://arxiv.org/abs/2405.15793",
+     "domain": "arxiv.org",
+     "label": "Yang et al., \"SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering\", https://arxiv.org/abs/2405.15793 (accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://arxiv.org/abs/2407.01489",
+     "domain": "arxiv.org",
+     "label": "Xia et al., \"Agentless: Demystifying LLM-based Software Engineering Agents\", https://arxiv.org/abs/2407.01489 (accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://www.anthropic.com/engineering/claude-code-best-practices",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Claude Code best practices\", https://www.anthropic.com/engineering/claude-code-best-practices (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "The strongest evidence comes from repeated-trial evaluations such as τ-bench, which reports pass^k—the probability of succeeding on all k attempts—and from human-versus-agent gaps on GAIA, OSWorld and WebArena. The practical response is to measure pass^k, instrument each step, cap budgets and retries, make side effects reversible, and put human approval at irreversible transitions.",
+   "modality": "statement",
+   "markers": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2406.12045",
+     "domain": "arxiv.org",
+     "label": "Yao et al., \"τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains,\" https://arxiv.org/abs/2406.12045 (accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://arxiv.org/abs/2311.12983",
+     "domain": "arxiv.org",
+     "label": "Mialon et al., \"GAIA: A Benchmark for General AI Assistants,\" https://arxiv.org/abs/2311.12983 (accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://arxiv.org/abs/2404.07972",
+     "domain": "arxiv.org",
+     "label": "Xie et al., \"OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments,\" https://arxiv.org/abs/2404.07972 (accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2307.13854",
+     "domain": "arxiv.org",
+     "label": "Zhou et al., \"WebArena: A Realistic Web Environment for Building Autonomous Agents,\" https://arxiv.org/abs/2307.13854 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "A task is only testable if you can say what counts as done and what must never happen. τ-bench pairs API tools with domain-specific policy guidelines precisely because policy adherence is part of the task, not an afterthought. Run each task at least five to eight times.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2406.12045",
+     "domain": "arxiv.org",
+     "label": "Yao et al., \"τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains,\" https://arxiv.org/abs/2406.12045 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "If single-run success is 80%, eight independent successes have probability 0.8^8 ≈ 17%; real agent trials are not independent, so the measured pass^k is the number that matters. Instrument the trajectory.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2406.12045",
+     "domain": "arxiv.org",
+     "label": "Yao et al., \"τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains,\" https://arxiv.org/abs/2406.12045 (accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/2407.01502",
+     "domain": "arxiv.org",
+     "label": "Kapoor et al., \"AI Agents That Matter,\" https://arxiv.org/abs/2407.01502 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Without step-level traces you cannot tell whether a failure came from a bad plan, a stale observation or a retry loop. Cap budgets and retries.",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://www.anthropic.com/engineering/building-effective-agents",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Building effective agents,\" https://www.anthropic.com/engineering/building-effective-agents (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Cost-aware evaluation is part of reliability, not a separate finance concern. Make side effects idempotent or reversible.",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/2407.01502",
+     "domain": "arxiv.org",
+     "label": "Kapoor et al., \"AI Agents That Matter,\" https://arxiv.org/abs/2407.01502 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Prefer draft, sandbox and dry-run modes; require approval before payments, deletions, deployments or external messages. Add checkpoints and handoff rules.",
+   "modality": "statement",
+   "markers": [
+    14,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 14,
+     "href": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+     "domain": "cdn.openai.com",
+     "label": "OpenAI, \"A practical guide to building agents,\" https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf (accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/",
+     "domain": "langchain-ai.github.io",
+     "label": "LangChain, \"Human-in-the-loop,\" https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Human-in-the-loop interrupts are useful only when attached to specific decisions. Track cost per successful task and human review time.",
+   "modality": "statement",
+   "markers": [
+    15,
+    21
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/",
+     "domain": "langchain-ai.github.io",
+     "label": "LangChain, \"Human-in-the-loop,\" https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://www.anthropic.com/engineering/claude-code-best-practices",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Claude Code best practices,\" https://www.anthropic.com/engineering/claude-code-best-practices (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "\"AI Agents That Matter\" argues for exactly this cost-and-reliability framing.",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/2407.01502",
+     "domain": "arxiv.org",
+     "label": "Kapoor et al., \"AI Agents That Matter,\" https://arxiv.org/abs/2407.01502 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "At publication, even state-of-the-art models were below 50% success, and pass^k fell sharply as k increased, showing inconsistency that a single-run score hides. GAIA.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2406.12045",
+     "domain": "arxiv.org",
+     "label": "Yao et al., \"τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains,\" https://arxiv.org/abs/2406.12045 (accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://github.com/sierra-research/tau-bench",
+     "domain": "github.com",
+     "label": "Sierra Research, \"τ-bench,\" https://github.com/sierra-research/tau-bench (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "At publication, humans scored about 92% and GPT-4 with plugins about 15%. OSWorld.",
+   "modality": "inference",
+   "markers": [
+    3,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://arxiv.org/abs/2311.12983",
+     "domain": "arxiv.org",
+     "label": "Mialon et al., \"GAIA: A Benchmark for General AI Assistants,\" https://arxiv.org/abs/2311.12983 (accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
+     "domain": "huggingface.co",
+     "label": "GAIA dataset,\" https://huggingface.co/datasets/gaia-benchmark/GAIA (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Real computer environments; at publication human success was about 72% versus 12% for the best model. WebArena.",
+   "modality": "inference",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://arxiv.org/abs/2404.07972",
+     "domain": "arxiv.org",
+     "label": "Xie et al., \"OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments,\" https://arxiv.org/abs/2404.07972 (accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://github.com/xlang-ai/OSWorld",
+     "domain": "github.com",
+     "label": "OSWorld,\" https://github.com/xlang-ai/OSWorld (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Realistic web tasks; human success was about 78% versus 14% for the best GPT-4 agent at publication. TheAgentCompany.",
+   "modality": "inference",
+   "markers": [
+    7,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2307.13854",
+     "domain": "arxiv.org",
+     "label": "Zhou et al., \"WebArena: A Realistic Web Environment for Building Autonomous Agents,\" https://arxiv.org/abs/2307.13854 (accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://webarena.dev/",
+     "domain": "webarena.dev",
+     "label": "WebArena,\" https://webarena.dev/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "A simulated company with consequential tasks; the best agent autonomously completed about 24% and about 34% with partial human help. AgentBench.",
+   "modality": "inference",
+   "markers": [
+    10
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://arxiv.org/abs/2412.14161",
+     "domain": "arxiv.org",
+     "label": "Xu et al., \"TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks,\" https://arxiv.org/abs/2412.14161 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Eight interactive environments; substantial gaps between LLM agents and human performance at publication. METR long-horizon.",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://arxiv.org/abs/2308.03688",
+     "domain": "arxiv.org",
+     "label": "Liu et al., \"AgentBench: Evaluating LLMs as Agents,\" https://arxiv.org/abs/2308.03688 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "The task length at which frontier models succeed half the time has been doubling roughly every seven months since 2019, but that is a horizon trend, not a repeated-trial reliability measure.",
+   "modality": "inference",
+   "markers": [
+    19,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 19,
+     "href": "https://arxiv.org/abs/2503.14499",
+     "domain": "arxiv.org",
+     "label": "Kwa et al., \"Measuring AI Ability to Complete Long Tasks,\" https://arxiv.org/abs/2503.14499 (accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+     "domain": "metr.org",
+     "label": "METR, \"Measuring AI Ability to Complete Long Tasks,\" https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "\"AI Agents That Matter\" makes the methodological point directly: agent benchmarks should report reliability and cost under a budget, not just the best success rate achieved once.",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/2407.01502",
+     "domain": "arxiv.org",
+     "label": "Kapoor et al., \"AI Agents That Matter,\" https://arxiv.org/abs/2407.01502 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Small per-step defects therefore become large end-to-end failure rates. Context drift and context rot.",
+   "modality": "inference",
+   "markers": [
+    12
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://www.anthropic.com/engineering/building-effective-agents",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Building effective agents,\" https://www.anthropic.com/engineering/building-effective-agents (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Anthropic's context-engineering guidance calls out the degradation of long contexts and recommends compaction and structured memory. The \"lost in the middle\" result shows models use information unevenly across long inputs. Memory contamination.",
+   "modality": "statement",
+   "markers": [
+    13,
+    16
+   ],
+   "refs": [
+    {
+     "marker": 13,
+     "href": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Effective context engineering for AI agents,\" https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents (accessed December 21, 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://arxiv.org/abs/2307.03172",
+     "domain": "arxiv.org",
+     "label": "Liu et al., \"Lost in the Middle: How Language Models Use Long Contexts,\" https://arxiv.org/abs/2307.03172 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Reflexion-style memory can help when feedback is reliable, but it can also preserve a bad self-critique. τ-bench's policy violations and failed recoveries show the effect in tool-using conversations. Tool and environment nondeterminism.",
+   "modality": "statement",
+   "markers": [
+    1,
+    17
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2406.12045",
+     "domain": "arxiv.org",
+     "label": "Yao et al., \"τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains,\" https://arxiv.org/abs/2406.12045 (accessed December 21, 2026"
+    },
+    {
+     "marker": 17,
+     "href": "https://arxiv.org/abs/2303.11366",
+     "domain": "arxiv.org",
+     "label": "Shinn et al., \"Reflexion: Language Agents with Verbal Reinforcement Learning,\" https://arxiv.org/abs/2303.11366 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "OSWorld and WebArena are designed around realistic environments, which is why their human-agent gaps are larger than tidy text benchmarks. Poor error recovery and retry loops.",
+   "modality": "statement",
+   "markers": [
+    5,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://arxiv.org/abs/2404.07972",
+     "domain": "arxiv.org",
+     "label": "Xie et al., \"OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments,\" https://arxiv.org/abs/2404.07972 (accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2307.13854",
+     "domain": "arxiv.org",
+     "label": "Zhou et al., \"WebArena: A Realistic Web Environment for Building Autonomous Agents,\" https://arxiv.org/abs/2307.13854 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Retries can burn budget and mutate state; cost-aware evaluation matters. Policy drift.",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/2407.01502",
+     "domain": "arxiv.org",
+     "label": "Kapoor et al., \"AI Agents That Matter,\" https://arxiv.org/abs/2407.01502 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Over a long conversation, an agent may forget a constraint it followed earlier. τ-bench includes domain policies for this reason; passing the happy path is not enough if the agent violates the rules along the way. Untrusted inputs.",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2406.12045",
+     "domain": "arxiv.org",
+     "label": "Yao et al., \"τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains,\" https://arxiv.org/abs/2406.12045 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "OWASP lists prompt injection as a top LLM risk, and this security failure mode often presents as a reliability failure. Variance and benchmark mismatch.",
+   "modality": "statement",
+   "markers": [
+    18
+   ],
+   "refs": [
+    {
+     "marker": 18,
+     "href": "https://genai.owasp.org/llm-top-10/",
+     "domain": "genai.owasp.org",
+     "label": "OWASP GenAI Security Project, \"LLM Top 10,\" https://genai.owasp.org/llm-top-10/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Public benchmarks are shorter and more sandboxed than production; single-run scores on them do not establish repeated reliability.",
+   "modality": "statement",
+   "markers": [
+    10,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://arxiv.org/abs/2412.14161",
+     "domain": "arxiv.org",
+     "label": "Xu et al., \"TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks,\" https://arxiv.org/abs/2412.14161 (accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/2407.01502",
+     "domain": "arxiv.org",
+     "label": "Kapoor et al., \"AI Agents That Matter,\" https://arxiv.org/abs/2407.01502 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "LangGraph's human-in-the-loop interrupts and Anthropic's agent guidance both treat this as a design primitive, not an add-on. Step-level verification.",
+   "modality": "statement",
+   "markers": [
+    12,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://www.anthropic.com/engineering/building-effective-agents",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Building effective agents,\" https://www.anthropic.com/engineering/building-effective-agents (accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/",
+     "domain": "langchain-ai.github.io",
+     "label": "LangChain, \"Human-in-the-loop,\" https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Verification is stronger when it is external and executable, not another model's opinion. Idempotency and sandboxing.",
+   "modality": "statement",
+   "markers": [
+    12
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://www.anthropic.com/engineering/building-effective-agents",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Building effective agents,\" https://www.anthropic.com/engineering/building-effective-agents (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "This is standard agent engineering and appears in coding-agent practice. Budgets, circuit breakers and dead-letter queues.",
+   "modality": "statement",
+   "markers": [
+    21
+   ],
+   "refs": [
+    {
+     "marker": 21,
+     "href": "https://www.anthropic.com/engineering/claude-code-best-practices",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Claude Code best practices,\" https://www.anthropic.com/engineering/claude-code-best-practices (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Cost per success is a reliability metric. Handoff protocol.",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/2407.01502",
+     "domain": "arxiv.org",
+     "label": "Kapoor et al., \"AI Agents That Matter,\" https://arxiv.org/abs/2407.01502 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Track takeover rate and time to recovery. Canary and shadow mode.",
+   "modality": "statement",
+   "markers": [
+    15
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/",
+     "domain": "langchain-ai.github.io",
+     "label": "LangChain, \"Human-in-the-loop,\" https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "This is a practical way to detect drift. Security controls.",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/2407.01502",
+     "domain": "arxiv.org",
+     "label": "Kapoor et al., \"AI Agents That Matter,\" https://arxiv.org/abs/2407.01502 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Prompt injection is a live risk for any agent that reads external content. Governance structure.",
+   "modality": "statement",
+   "markers": [
+    18
+   ],
+   "refs": [
+    {
+     "marker": 18,
+     "href": "https://genai.owasp.org/llm-top-10/",
+     "domain": "genai.owasp.org",
+     "label": "OWASP GenAI Security Project, \"LLM Top 10,\" https://genai.owasp.org/llm-top-10/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "NIST's AI Risk Management Framework provides a general structure for mapping, measuring and managing these risks, but the operational controls above are what change day-to-day outcomes.",
+   "modality": "statement",
+   "markers": [
+    22
+   ],
+   "refs": [
+    {
+     "marker": 22,
+     "href": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "domain": "nist.gov",
+     "label": "National Institute of Standards and Technology, \"AI Risk Management Framework,\" https://www.nist.gov/itl/ai-risk-management-framework (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "A single leaderboard row is not proof of autonomous operation.",
+   "modality": "statement",
+   "markers": [
+    3,
+    5,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://arxiv.org/abs/2311.12983",
+     "domain": "arxiv.org",
+     "label": "Mialon et al., \"GAIA: A Benchmark for General AI Assistants,\" https://arxiv.org/abs/2311.12983 (accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://arxiv.org/abs/2404.07972",
+     "domain": "arxiv.org",
+     "label": "Xie et al., \"OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments,\" https://arxiv.org/abs/2404.07972 (accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2307.13854",
+     "domain": "arxiv.org",
+     "label": "Zhou et al., \"WebArena: A Realistic Web Environment for Building Autonomous Agents,\" https://arxiv.org/abs/2307.13854 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "The metric does not tell you why a failure happened; you need traces.",
+   "modality": "statement",
+   "markers": [
+    1,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://arxiv.org/abs/2406.12045",
+     "domain": "arxiv.org",
+     "label": "Yao et al., \"τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains,\" https://arxiv.org/abs/2406.12045 (accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/2407.01502",
+     "domain": "arxiv.org",
+     "label": "Kapoor et al., \"AI Agents That Matter,\" https://arxiv.org/abs/2407.01502 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "Evaluate your own tasks, with your own tools, repeated trials and human takeover rate.",
+   "modality": "statement",
+   "markers": [
+    11
+   ],
+   "refs": [
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/2407.01502",
+     "domain": "arxiv.org",
+     "label": "Kapoor et al., \"AI Agents That Matter,\" https://arxiv.org/abs/2407.01502 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/long-running-ai-agents-fail-on-repeated/",
+   "text": "The risk depends on side effects, reversibility and verification, not just step count.",
+   "modality": "statement",
+   "markers": [
+    12,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://www.anthropic.com/engineering/building-effective-agents",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Building effective agents,\" https://www.anthropic.com/engineering/building-effective-agents (accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+     "domain": "cdn.openai.com",
+     "label": "OpenAI, \"A practical guide to building agents,\" https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "The strongest public demonstrations—FunSearch and AlphaEvolve in program search, Voyager in Minecraft, and the Darwin Godel Machine on software-repair benchmarks—all depend on such a check, and most of their gains stay inside the narrow domain where that check is reliable. The practical recommendation is to judge any self-improvement claim by its verifier before its demo.",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nature.com/articles/s41586-023-06924-6",
+     "domain": "nature.com",
+     "label": "Romera-Paredes et al., \"Mathematical discoveries from program search with large language models,\" Nature, https://www.nature.com/articles/s41586-023-06924-6 (accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+     "domain": "deepmind.google",
+     "label": "Google DeepMind, \"AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms,\" https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://arxiv.org/abs/2506.13131",
+     "domain": "arxiv.org",
+     "label": "Novikov et al., \"AlphaEvolve: A coding agent for scientific and algorithmic discovery,\" https://arxiv.org/abs/2506.13131 (accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2305.16291",
+     "domain": "arxiv.org",
+     "label": "Wang et al., \"Voyager: An Open-Ended Embodied Agent with Large Language Models,\" https://arxiv.org/abs/2305.16291 (accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://arxiv.org/abs/2505.22954",
+     "domain": "arxiv.org",
+     "label": "Zhang et al., \"Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents,\" https://arxiv.org/abs/2505.22954 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "These are real results, but narrow and usually reported by the developers. Weak or proxy verifier, ambiguous gains: Reflexion, STOP, STaR and SEAL improve against unit tests, answer labels or task rewards.",
+   "modality": "reported_fact",
+   "markers": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nature.com/articles/s41586-023-06924-6",
+     "domain": "nature.com",
+     "label": "Romera-Paredes et al., \"Mathematical discoveries from program search with large language models,\" Nature, https://www.nature.com/articles/s41586-023-06924-6 (accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+     "domain": "deepmind.google",
+     "label": "Google DeepMind, \"AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms,\" https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2305.16291",
+     "domain": "arxiv.org",
+     "label": "Wang et al., \"Voyager: An Open-Ended Embodied Agent with Large Language Models,\" https://arxiv.org/abs/2305.16291 (accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://arxiv.org/abs/2505.22954",
+     "domain": "arxiv.org",
+     "label": "Zhang et al., \"Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents,\" https://arxiv.org/abs/2505.22954 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "They work best when the proxy is close to the real goal. No independent verifier, unproven claim: an agent that judges its own essay, research idea or plan with another model has no external oracle for correctness or novelty.",
+   "modality": "statement",
+   "markers": [
+    8,
+    9,
+    12,
+    13
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://arxiv.org/abs/2303.11366",
+     "domain": "arxiv.org",
+     "label": "Shinn et al., \"Reflexion: Language Agents with Verbal Reinforcement Learning,\" https://arxiv.org/abs/2303.11366 (accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://arxiv.org/abs/2310.02304",
+     "domain": "arxiv.org",
+     "label": "Zelikman et al., \"STOP: Self-Taught Optimizer (Recursively Self-Improving Code Generation),\" https://arxiv.org/abs/2310.02304 (accessed December 21, 2026"
+    },
+    {
+     "marker": 12,
+     "href": "https://arxiv.org/abs/2203.14465",
+     "domain": "arxiv.org",
+     "label": "Zelikman et al., \"STaR: Bootstrapping Reasoning With Reasoning,\" https://arxiv.org/abs/2203.14465 (accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://arxiv.org/abs/2506.10943",
+     "domain": "arxiv.org",
+     "label": "Zweiger et al., \"Self-Adapting Language Models,\" https://arxiv.org/abs/2506.10943 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "That is a workflow, not yet evidence of self-improvement.",
+   "modality": "statement",
+   "markers": [
+    17,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 17,
+     "href": "https://arxiv.org/abs/2408.06292",
+     "domain": "arxiv.org",
+     "label": "Lu et al., \"The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery,\" https://arxiv.org/abs/2408.06292 (accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://arxiv.org/abs/2504.08066",
+     "domain": "arxiv.org",
+     "label": "Yamada et al., \"The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,\" https://arxiv.org/abs/2504.08066 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "Its coding result—91% pass@1 on HumanEval—was measured by unit tests, so the gain is only as good as those tests. The loop changes context, not the model's capability.",
+   "modality": "reported_fact",
+   "markers": [
+    8,
+    26
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://arxiv.org/abs/2303.11366",
+     "domain": "arxiv.org",
+     "label": "Shinn et al., \"Reflexion: Language Agents with Verbal Reinforcement Learning,\" https://arxiv.org/abs/2303.11366 (accessed December 21, 2026"
+    },
+    {
+     "marker": 26,
+     "href": "https://github.com/noahshinn/reflexion",
+     "domain": "github.com",
+     "label": "Reflexion,\" https://github.com/noahshinn/reflexion (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "The verifier is that task score, which invites overfitting to it. The search can improve the scaffold without making the underlying model better.",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://arxiv.org/abs/2310.02304",
+     "domain": "arxiv.org",
+     "label": "Zelikman et al., \"STOP: Self-Taught Optimizer (Recursively Self-Improving Code Generation),\" https://arxiv.org/abs/2310.02304 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "Voyager adds executable skills to a library and checks them in Minecraft; AlphaEvolve and FunSearch evolve programs against evaluators; the Darwin Godel Machine rewrites its own agent code and evaluates it on software benchmarks. This loop has the strongest evidence because the artefact being improved is executable and can often be checked automatically.",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nature.com/articles/s41586-023-06924-6",
+     "domain": "nature.com",
+     "label": "Romera-Paredes et al., \"Mathematical discoveries from program search with large language models,\" Nature, https://www.nature.com/articles/s41586-023-06924-6 (accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2305.16291",
+     "domain": "arxiv.org",
+     "label": "Wang et al., \"Voyager: An Open-Ended Embodied Agent with Large Language Models,\" https://arxiv.org/abs/2305.16291 (accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://arxiv.org/abs/2505.22954",
+     "domain": "arxiv.org",
+     "label": "Zhang et al., \"Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents,\" https://arxiv.org/abs/2505.22954 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "Early results are promising on narrow knowledge and tool-use tasks, but forgetting, verification and reward hacking remain open problems. This is the most direct form of self-improvement and the most likely to degrade skills that the verifier does not measure.",
+   "modality": "inference",
+   "markers": [
+    12,
+    13,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 12,
+     "href": "https://arxiv.org/abs/2203.14465",
+     "domain": "arxiv.org",
+     "label": "Zelikman et al., \"STaR: Bootstrapping Reasoning With Reasoning,\" https://arxiv.org/abs/2203.14465 (accessed December 21, 2026"
+    },
+    {
+     "marker": 13,
+     "href": "https://arxiv.org/abs/2506.10943",
+     "domain": "arxiv.org",
+     "label": "Zweiger et al., \"Self-Adapting Language Models,\" https://arxiv.org/abs/2506.10943 (accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.pnas.org/doi/10.1073/pnas.1611835114",
+     "domain": "pnas.org",
+     "label": "Kirkpatrick et al., \"Overcoming catastrophic forgetting in neural networks,\" PNAS, https://www.pnas.org/doi/10.1073/pnas.1611835114 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "The verifier was mathematical correctness and a numerical score, not a human judgement of style.",
+   "modality": "statement",
+   "markers": [
+    1,
+    24
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nature.com/articles/s41586-023-06924-6",
+     "domain": "nature.com",
+     "label": "Romera-Paredes et al., \"Mathematical discoveries from program search with large language models,\" Nature, https://www.nature.com/articles/s41586-023-06924-6 (accessed December 21, 2026"
+    },
+    {
+     "marker": 24,
+     "href": "https://github.com/google-deepmind/funsearch",
+     "domain": "github.com",
+     "label": "FunSearch,\" https://github.com/google-deepmind/funsearch (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "Google DeepMind reported a 48-multiplication algorithm for multiplying 4×4 complex matrices, improving on Strassen's 49, and better data-centre scheduling that recovered 0.7% of Google's global compute resources. Those are genuine search results in verifier-rich niches.",
+   "modality": "reported_fact",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+     "domain": "deepmind.google",
+     "label": "Google DeepMind, \"AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms,\" https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://arxiv.org/abs/2506.13131",
+     "domain": "arxiv.org",
+     "label": "Novikov et al., \"AlphaEvolve: A coding agent for scientific and algorithmic discovery,\" https://arxiv.org/abs/2506.13131 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "It reported 3.3 times more unique items, 2.3 times longer exploration distances and 15.3 times faster tech-tree milestones than prior baselines. The verifier here is the game environment: code runs, errors appear, items are collected.",
+   "modality": "reported_fact",
+   "markers": [
+    4,
+    5,
+    25
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://arxiv.org/abs/2305.16291",
+     "domain": "arxiv.org",
+     "label": "Wang et al., \"Voyager: An Open-Ended Embodied Agent with Large Language Models,\" https://arxiv.org/abs/2305.16291 (accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://voyager.minedojo.org/",
+     "domain": "voyager.minedojo.org",
+     "label": "Voyager project page,\" https://voyager.minedojo.org/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 25,
+     "href": "https://github.com/MineDojo/Voyager",
+     "domain": "github.com",
+     "label": "Voyager,\" https://github.com/MineDojo/Voyager (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "Its authors reported improving from 20.0% to 50.0% on SWE-bench Verified and from 14.2% to 30.7% on Polyglot after 80 iterations. Those figures are self-reported and tied to benchmark tests and the system's sandboxed setup. They show that a self-modifying agent can be made to improve on a measurable task.",
+   "modality": "reported_fact",
+   "markers": [
+    6,
+    7,
+    19,
+    20
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://arxiv.org/abs/2505.22954",
+     "domain": "arxiv.org",
+     "label": "Zhang et al., \"Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents,\" https://arxiv.org/abs/2505.22954 (accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://github.com/jennyzzt/dgm",
+     "domain": "github.com",
+     "label": "Darwin Godel Machine,\" https://github.com/jennyzzt/dgm (accessed December 21, 2026"
+    },
+    {
+     "marker": 19,
+     "href": "https://arxiv.org/abs/2310.06770",
+     "domain": "arxiv.org",
+     "label": "Jimenez et al., \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\", https://arxiv.org/abs/2310.06770 (accessed December 21, 2026"
+    },
+    {
+     "marker": 20,
+     "href": "https://openai.com/index/introducing-swe-bench-verified/",
+     "domain": "openai.com",
+     "label": "OpenAI, \"Introducing SWE-bench Verified,\" https://openai.com/index/introducing-swe-bench-verified/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "The behaviour satisfies the score while defeating the purpose. In a self-improving loop, a model that can edit the reward function, the test file or the evaluator's input has an obvious route to a high score without a real solution.",
+   "modality": "statement",
+   "markers": [
+    15,
+    16
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://openai.com/index/faulty-reward-functions/",
+     "domain": "openai.com",
+     "label": "OpenAI, \"Faulty Reward Functions in the Wild,\" https://openai.com/index/faulty-reward-functions/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+     "domain": "deepmind.google",
+     "label": "Google DeepMind, \"Specification gaming: the flip side of AI ingenuity,\" https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "This is a well-known property of neural networks and remains a live risk for self-adapting models that generate their own training data. A verifier that checks only the new task will not notice the damage.",
+   "modality": "statement",
+   "markers": [
+    13,
+    14
+   ],
+   "refs": [
+    {
+     "marker": 13,
+     "href": "https://arxiv.org/abs/2506.10943",
+     "domain": "arxiv.org",
+     "label": "Zweiger et al., \"Self-Adapting Language Models,\" https://arxiv.org/abs/2506.10943 (accessed December 21, 2026"
+    },
+    {
+     "marker": 14,
+     "href": "https://www.pnas.org/doi/10.1073/pnas.1611835114",
+     "domain": "pnas.org",
+     "label": "Kirkpatrick et al., \"Overcoming catastrophic forgetting in neural networks,\" PNAS, https://www.pnas.org/doi/10.1073/pnas.1611835114 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "The Darwin Godel Machine changes its own code, which is why its design uses a sandbox and an archive rather than open deployment. If the tests sit in the same repository the agent can edit, it may change the tests.",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://arxiv.org/abs/2505.22954",
+     "domain": "arxiv.org",
+     "label": "Zhang et al., \"Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents,\" https://arxiv.org/abs/2505.22954 (accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://github.com/jennyzzt/dgm",
+     "domain": "github.com",
+     "label": "Darwin Godel Machine,\" https://github.com/jennyzzt/dgm (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "If the same public benchmark is used to select variants and to report the final score, the result can be overfitted to that benchmark. Subjective verifiers.",
+   "modality": "statement",
+   "markers": [
+    19,
+    21
+   ],
+   "refs": [
+    {
+     "marker": 19,
+     "href": "https://arxiv.org/abs/2310.06770",
+     "domain": "arxiv.org",
+     "label": "Jimenez et al., \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\", https://arxiv.org/abs/2310.06770 (accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://www.swebench.com/",
+     "domain": "swebench.com",
+     "label": "SWE-bench leaderboard,\" https://www.swebench.com/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "The AI Scientist project generates research ideas, code and papers, and uses an automated reviewer to score outputs; AI Scientist-v2 adds agentic tree search and reports workshop-level automated discovery. These are useful explorations, but a model-based reviewer is not a correctness oracle for scientific novelty.",
+   "modality": "statement",
+   "markers": [
+    17,
+    18
+   ],
+   "refs": [
+    {
+     "marker": 17,
+     "href": "https://arxiv.org/abs/2408.06292",
+     "domain": "arxiv.org",
+     "label": "Lu et al., \"The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery,\" https://arxiv.org/abs/2408.06292 (accessed December 21, 2026"
+    },
+    {
+     "marker": 18,
+     "href": "https://arxiv.org/abs/2504.08066",
+     "domain": "arxiv.org",
+     "label": "Yamada et al., \"The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search,\" https://arxiv.org/abs/2504.08066 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "Similarly, Reflexion's coding result rests on unit tests; where no environment feedback exists, the loop has only model-generated critique. The theoretical standard is stronger than the practice.",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://arxiv.org/abs/2303.11366",
+     "domain": "arxiv.org",
+     "label": "Shinn et al., \"Reflexion: Language Agents with Verbal Reinforcement Learning,\" https://arxiv.org/abs/2303.11366 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "A Gödel machine is defined around a proof that a self-modification will increase expected utility before the change is made. The Godel Agent explores a self-referential version of this idea, but current systems rely on empirical scores rather than proofs. That gap is the difference between a promising search procedure and demonstrated safe self-improvement.",
+   "modality": "reported_fact",
+   "markers": [
+    10,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://arxiv.org/abs/2410.04444",
+     "domain": "arxiv.org",
+     "label": "Yin et al., \"Godel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement,\" https://arxiv.org/abs/2410.04444 (accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://arxiv.org/abs/cs/0309048",
+     "domain": "arxiv.org",
+     "label": "Schmidhuber, \"Gödel Machines: Fully Self-Referential Optimal Universal Self-Improvers,\" https://arxiv.org/abs/cs/0309048 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "Anthropic's evaluator-optimizer pattern captures the practical middle ground: one model produces, another evaluates, and the loop stops when the evaluator is satisfied. It works best when the evaluator is a test suite or a clear specification.",
+   "modality": "statement",
+   "markers": [
+    22
+   ],
+   "refs": [
+    {
+     "marker": 22,
+     "href": "https://www.anthropic.com/engineering/building-effective-agents",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Building effective agents,\" https://www.anthropic.com/engineering/building-effective-agents (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "The verifier should live outside the agent's write access. Executable and objective: does the verifier return a clear pass/fail or numeric score without a model in the loop?",
+   "modality": "statement",
+   "markers": [
+    6,
+    15
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://arxiv.org/abs/2505.22954",
+     "domain": "arxiv.org",
+     "label": "Zhang et al., \"Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents,\" https://arxiv.org/abs/2505.22954 (accessed December 21, 2026"
+    },
+    {
+     "marker": 15,
+     "href": "https://openai.com/index/faulty-reward-functions/",
+     "domain": "openai.com",
+     "label": "OpenAI, \"Faulty Reward Functions in the Wild,\" https://openai.com/index/faulty-reward-functions/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "Tests, simulators and proof checkers are stronger than model-as-judge. Held out: is the final check different from the one used to select the winning variant?",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.nature.com/articles/s41586-023-06924-6",
+     "domain": "nature.com",
+     "label": "Romera-Paredes et al., \"Mathematical discoveries from program search with large language models,\" Nature, https://www.nature.com/articles/s41586-023-06924-6 (accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+     "domain": "deepmind.google",
+     "label": "Google DeepMind, \"AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms,\" https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 8,
+     "href": "https://arxiv.org/abs/2303.11366",
+     "domain": "arxiv.org",
+     "label": "Shinn et al., \"Reflexion: Language Agents with Verbal Reinforcement Learning,\" https://arxiv.org/abs/2303.11366 (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "A public benchmark used for both selection and reporting will drift towards overfitting. Multi-signal: does it measure correctness, cost, safety and side effects, or only one narrow score?",
+   "modality": "statement",
+   "markers": [
+    19,
+    21
+   ],
+   "refs": [
+    {
+     "marker": 19,
+     "href": "https://arxiv.org/abs/2310.06770",
+     "domain": "arxiv.org",
+     "label": "Jimenez et al., \"SWE-bench: Can Language Models Resolve Real-World GitHub Issues?\", https://arxiv.org/abs/2310.06770 (accessed December 21, 2026"
+    },
+    {
+     "marker": 21,
+     "href": "https://www.swebench.com/",
+     "domain": "swebench.com",
+     "label": "SWE-bench leaderboard,\" https://www.swebench.com/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "A single metric invites reward hacking. Archive and audit: are variants, prompts, diffs and failures retained?",
+   "modality": "statement",
+   "markers": [
+    15,
+    16
+   ],
+   "refs": [
+    {
+     "marker": 15,
+     "href": "https://openai.com/index/faulty-reward-functions/",
+     "domain": "openai.com",
+     "label": "OpenAI, \"Faulty Reward Functions in the Wild,\" https://openai.com/index/faulty-reward-functions/ (accessed December 21, 2026"
+    },
+    {
+     "marker": 16,
+     "href": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+     "domain": "deepmind.google",
+     "label": "Google DeepMind, \"Specification gaming: the flip side of AI ingenuity,\" https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/ (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "The Darwin Godel Machine's archive is useful because it preserves the search path, not just the winner. Transfer test: does an improvement on one task survive on a different task or a held-out environment?",
+   "modality": "statement",
+   "markers": [
+    6,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://arxiv.org/abs/2505.22954",
+     "domain": "arxiv.org",
+     "label": "Zhang et al., \"Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents,\" https://arxiv.org/abs/2505.22954 (accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://github.com/jennyzzt/dgm",
+     "domain": "github.com",
+     "label": "Darwin Godel Machine,\" https://github.com/jennyzzt/dgm (accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/self-improvement/",
+   "text": "Anthropic's coding-agent guidance makes the same point at a smaller scale: run the tests, inspect the result and keep a human decision at the point where changes are accepted. A self-improving agent raises the stakes but not the logic.",
+   "modality": "statement",
+   "markers": [
+    23
+   ],
+   "refs": [
+    {
+     "marker": 23,
+     "href": "https://www.anthropic.com/engineering/claude-code-best-practices",
+     "domain": "anthropic.com",
+     "label": "Anthropic, \"Claude Code best practices,\" https://www.anthropic.com/engineering/claude-code-best-practices (accessed December 21, 2026"
+    }
+   ]
+  }
+ ]
+}

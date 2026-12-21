@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-21T00:29:54",
+  "passed": true,
+  "baseline": {
+    "article_pages": 5,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "Autonomous_and_self-improving_AI_a_6f4ff5": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Autonomous_and_self-improving_AI_a_6f4ff5_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "current": {
+    "article_pages": 5,
+    "amazon_specific_pages": 0,
+    "amazon_fallback_pages": 0,
+    "ebay_specific_pages": 0,
+    "ebay_fallback_pages": 0,
+    "pages": {
+      "Autonomous_and_self-improving_AI_a_6f4ff5": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Autonomous_and_self-improving_AI_a_6f4ff5_index": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      },
+      "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09": {
+        "amazon_specific": false,
+        "amazon_fallback": false,
+        "ebay_specific": false,
+        "ebay_fallback": false
+      }
+    }
+  },
+  "shared_pages_compared": 5,
+  "regressions": []
+}

@@ -1,0 +1,862 @@
+{
+  "schema_version": 1,
+  "links_scanned": 119,
+  "unreadable_destination_total": 10,
+  "links": [
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://www.anthropic.com/engineering/building-effective-agents",
+      "target": "https://www.anthropic.com/engineering/building-effective-agents",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+      "target": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2308.11432",
+      "target": "https://arxiv.org/abs/2308.11432",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2210.03629",
+      "target": "https://arxiv.org/abs/2210.03629",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://github.com/Significant-Gravitas/AutoGPT",
+      "target": "https://github.com/Significant-Gravitas/AutoGPT",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://github.com/yoheinakajima/babyagi",
+      "target": "https://github.com/yoheinakajima/babyagi",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2308.03688",
+      "target": "https://arxiv.org/abs/2308.03688",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://langchain-ai.github.io/langgraph/",
+      "target": "https://langchain-ai.github.io/langgraph/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2308.08155",
+      "target": "https://arxiv.org/abs/2308.08155",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://github.com/microsoft/autogen",
+      "target": "https://github.com/microsoft/autogen",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://docs.crewai.com/",
+      "target": "https://docs.crewai.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2308.00352",
+      "target": "https://arxiv.org/abs/2308.00352",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2307.07924",
+      "target": "https://arxiv.org/abs/2307.07924",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://cognition.ai/blog/dont-build-multi-agents",
+      "target": "https://cognition.ai/blog/dont-build-multi-agents",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2407.01489",
+      "target": "https://arxiv.org/abs/2407.01489",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2310.06770",
+      "target": "https://arxiv.org/abs/2310.06770",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://openai.com/index/introducing-swe-bench-verified/",
+      "target": "https://openai.com/index/introducing-swe-bench-verified/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://www.swebench.com/",
+      "target": "https://www.swebench.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2405.15793",
+      "target": "https://arxiv.org/abs/2405.15793",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2407.16741",
+      "target": "https://arxiv.org/abs/2407.16741",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://github.com/All-Hands-AI/OpenHands",
+      "target": "https://github.com/All-Hands-AI/OpenHands",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://cognition.ai/blog/introducing-devin",
+      "target": "https://cognition.ai/blog/introducing-devin",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://docs.anthropic.com/en/docs/claude-code/overview",
+      "target": "https://docs.anthropic.com/en/docs/claude-code/overview",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://github.com/openai/codex",
+      "target": "https://github.com/openai/codex",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://www.anthropic.com/engineering/claude-code-best-practices",
+      "target": "https://www.anthropic.com/engineering/claude-code-best-practices",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://aider.chat/docs/benchmarks.html",
+      "target": "https://aider.chat/docs/benchmarks.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2503.14499",
+      "target": "https://arxiv.org/abs/2503.14499",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+      "target": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+      "target": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2305.16291",
+      "target": "https://arxiv.org/abs/2305.16291",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://voyager.minedojo.org/",
+      "target": "https://voyager.minedojo.org/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2408.06292",
+      "target": "https://arxiv.org/abs/2408.06292",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2504.08066",
+      "target": "https://arxiv.org/abs/2504.08066",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2303.11366",
+      "target": "https://arxiv.org/abs/2303.11366",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2310.02304",
+      "target": "https://arxiv.org/abs/2310.02304",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2410.04444",
+      "target": "https://arxiv.org/abs/2410.04444",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2505.22954",
+      "target": "https://arxiv.org/abs/2505.22954",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://github.com/jennyzzt/dgm",
+      "target": "https://github.com/jennyzzt/dgm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2506.10943",
+      "target": "https://arxiv.org/abs/2506.10943",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2311.12983",
+      "target": "https://arxiv.org/abs/2311.12983",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2404.07972",
+      "target": "https://arxiv.org/abs/2404.07972",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2307.13854",
+      "target": "https://arxiv.org/abs/2307.13854",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2406.12045",
+      "target": "https://arxiv.org/abs/2406.12045",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://genai.owasp.org/llm-top-10/",
+      "target": "https://genai.owasp.org/llm-top-10/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2406.13352",
+      "target": "https://arxiv.org/abs/2406.13352",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://arxiv.org/abs/2403.02691",
+      "target": "https://arxiv.org/abs/2403.02691",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "target": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+      "target": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://openai.com/index/computer-using-agent/",
+      "target": "https://openai.com/index/computer-using-agent/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5.md",
+      "anchor": "https://deepmind.google/technologies/project-mariner/",
+      "target": "https://deepmind.google/technologies/project-mariner/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://arxiv.org/abs/2310.06770",
+      "target": "https://arxiv.org/abs/2310.06770",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://www.swebench.com/",
+      "target": "https://www.swebench.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://openai.com/index/introducing-swe-bench-verified/",
+      "target": "https://openai.com/index/introducing-swe-bench-verified/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://huggingface.co/datasets/princeton-nlp/SWE-bench\\_Verified",
+      "target": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://arxiv.org/abs/2405.15793",
+      "target": "https://arxiv.org/abs/2405.15793",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://github.com/princeton-nlp/SWE-agent",
+      "target": "https://github.com/princeton-nlp/SWE-agent",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://arxiv.org/abs/2407.16741",
+      "target": "https://arxiv.org/abs/2407.16741",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://github.com/All-Hands-AI/OpenHands",
+      "target": "https://github.com/All-Hands-AI/OpenHands",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://arxiv.org/abs/2407.01489",
+      "target": "https://arxiv.org/abs/2407.01489",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://github.com/OpenAutoCoder/Agentless",
+      "target": "https://github.com/OpenAutoCoder/Agentless",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://aider.chat/docs/benchmarks.html",
+      "target": "https://aider.chat/docs/benchmarks.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://cognition.ai/blog/introducing-devin",
+      "target": "https://cognition.ai/blog/introducing-devin",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://docs.anthropic.com/en/docs/claude-code/overview",
+      "target": "https://docs.anthropic.com/en/docs/claude-code/overview",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://github.com/openai/codex",
+      "target": "https://github.com/openai/codex",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://www.anthropic.com/engineering/claude-code-best-practices",
+      "target": "https://www.anthropic.com/engineering/claude-code-best-practices",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://arxiv.org/abs/2504.11167",
+      "target": "https://arxiv.org/abs/2504.11167",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://github.com/princeton-nlp/SWE-bench",
+      "target": "https://github.com/princeton-nlp/SWE-bench",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://huggingface.co/datasets/princeton-nlp/SWE-bench\\_Lite",
+      "target": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://arxiv.org/abs/2410.03859",
+      "target": "https://arxiv.org/abs/2410.03859",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://www.answer.ai/posts/2024-09-12-devin.html",
+      "target": "https://www.answer.ai/posts/2024-09-12-devin.html",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4.md",
+      "anchor": "https://github.com/princeton-nlp/SWE-bench/tree/main/docker",
+      "target": "https://github.com/princeton-nlp/SWE-bench/tree/main/docker",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://arxiv.org/abs/2406.12045",
+      "target": "https://arxiv.org/abs/2406.12045",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://github.com/sierra-research/tau-bench",
+      "target": "https://github.com/sierra-research/tau-bench",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://arxiv.org/abs/2311.12983",
+      "target": "https://arxiv.org/abs/2311.12983",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
+      "target": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://arxiv.org/abs/2404.07972",
+      "target": "https://arxiv.org/abs/2404.07972",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://github.com/xlang-ai/OSWorld",
+      "target": "https://github.com/xlang-ai/OSWorld",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://arxiv.org/abs/2307.13854",
+      "target": "https://arxiv.org/abs/2307.13854",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://webarena.dev/",
+      "target": "https://webarena.dev/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://arxiv.org/abs/2308.03688",
+      "target": "https://arxiv.org/abs/2308.03688",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://arxiv.org/abs/2412.14161",
+      "target": "https://arxiv.org/abs/2412.14161",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://arxiv.org/abs/2407.01502",
+      "target": "https://arxiv.org/abs/2407.01502",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://www.anthropic.com/engineering/building-effective-agents",
+      "target": "https://www.anthropic.com/engineering/building-effective-agents",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "target": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+      "target": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://langchain-ai.github.io/langgraph/concepts/human\\_in\\_the\\_loop/",
+      "target": "https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://arxiv.org/abs/2307.03172",
+      "target": "https://arxiv.org/abs/2307.03172",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://arxiv.org/abs/2303.11366",
+      "target": "https://arxiv.org/abs/2303.11366",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://genai.owasp.org/llm-top-10/",
+      "target": "https://genai.owasp.org/llm-top-10/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://arxiv.org/abs/2503.14499",
+      "target": "https://arxiv.org/abs/2503.14499",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+      "target": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://www.anthropic.com/engineering/claude-code-best-practices",
+      "target": "https://www.anthropic.com/engineering/claude-code-best-practices",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711.md",
+      "anchor": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "target": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://www.nature.com/articles/s41586-023-06924-6",
+      "target": "https://www.nature.com/articles/s41586-023-06924-6",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+      "target": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://arxiv.org/abs/2506.13131",
+      "target": "https://arxiv.org/abs/2506.13131",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://arxiv.org/abs/2305.16291",
+      "target": "https://arxiv.org/abs/2305.16291",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://voyager.minedojo.org/",
+      "target": "https://voyager.minedojo.org/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://arxiv.org/abs/2505.22954",
+      "target": "https://arxiv.org/abs/2505.22954",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://github.com/jennyzzt/dgm",
+      "target": "https://github.com/jennyzzt/dgm",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://arxiv.org/abs/2303.11366",
+      "target": "https://arxiv.org/abs/2303.11366",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://arxiv.org/abs/2310.02304",
+      "target": "https://arxiv.org/abs/2310.02304",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://arxiv.org/abs/2410.04444",
+      "target": "https://arxiv.org/abs/2410.04444",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://arxiv.org/abs/cs/0309048",
+      "target": "https://arxiv.org/abs/cs/0309048",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://arxiv.org/abs/2203.14465",
+      "target": "https://arxiv.org/abs/2203.14465",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://arxiv.org/abs/2506.10943",
+      "target": "https://arxiv.org/abs/2506.10943",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://www.pnas.org/doi/10.1073/pnas.1611835114",
+      "target": "https://www.pnas.org/doi/10.1073/pnas.1611835114",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://openai.com/index/faulty-reward-functions/",
+      "target": "https://openai.com/index/faulty-reward-functions/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+      "target": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://arxiv.org/abs/2408.06292",
+      "target": "https://arxiv.org/abs/2408.06292",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://arxiv.org/abs/2504.08066",
+      "target": "https://arxiv.org/abs/2504.08066",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://arxiv.org/abs/2310.06770",
+      "target": "https://arxiv.org/abs/2310.06770",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://openai.com/index/introducing-swe-bench-verified/",
+      "target": "https://openai.com/index/introducing-swe-bench-verified/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://www.swebench.com/",
+      "target": "https://www.swebench.com/",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://www.anthropic.com/engineering/building-effective-agents",
+      "target": "https://www.anthropic.com/engineering/building-effective-agents",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://www.anthropic.com/engineering/claude-code-best-practices",
+      "target": "https://www.anthropic.com/engineering/claude-code-best-practices",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://github.com/google-deepmind/funsearch",
+      "target": "https://github.com/google-deepmind/funsearch",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://github.com/MineDojo/Voyager",
+      "target": "https://github.com/MineDojo/Voyager",
+      "generic": false,
+      "probable_mismatch": false
+    },
+    {
+      "page": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09.md",
+      "anchor": "https://github.com/noahshinn/reflexion",
+      "target": "https://github.com/noahshinn/reflexion",
+      "generic": false,
+      "probable_mismatch": false
+    }
+  ],
+  "generic_anchor_total": 0,
+  "probable_mismatch_total": 0,
+  "overoptimized_anchors": {},
+  "overoptimized_anchor_total": 0,
+  "rule": {
+    "generic_vocabulary": [
+      "click here",
+      "details",
+      "here",
+      "learn more",
+      "more info",
+      "read more",
+      "see more",
+      "this article",
+      "this page"
+    ],
+    "max_distinct_destinations_per_anchor": 1
+  },
+  "grants_authority": false,
+  "site_id": "l1-20261220-c-autonomous-ai-agents",
+  "pages_read": 5,
+  "status": "measured"
+}

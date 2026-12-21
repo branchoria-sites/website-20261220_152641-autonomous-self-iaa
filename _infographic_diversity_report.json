@@ -1,0 +1,124 @@
+{
+  "generated_at_utc": "2026-12-21T00:29:52.663869Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 4,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_index",
+      "title": "Autonomous and self improving AI agents: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Autonomous_and_self-improving_AI_a_6f4ff5",
+      "title": "What Autonomous AI Agents Can Really Do Today",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "versus",
+        "structure_layers"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "taxonomy"
+      ],
+      "titles": [
+        "The Re Act Agentic Loop Pattern",
+        "Agentless vs. Multi Agent Orchestration",
+        "Open Source Agentic Stack Layers"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.111,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+      "title": "Can AI Coding Agents Really Fix Real Software Bugs?",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "cards_grid",
+        "list_vertical"
+      ],
+      "roles": [
+        "process",
+        "summary",
+        "summary"
+      ],
+      "titles": [
+        "Validating Coding Agent Bug Fixes",
+        "SWE bench vs. SWE bench Verified",
+        "Coding Agent Deployment Limits"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.286,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+      "title": "Why Long Running AI Agents Fail on the Tenth Try",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_history",
+        "quadrant",
+        "myth_facts"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "myth_busting"
+      ],
+      "titles": [
+        "Reliability Checklist for Long Running Agents",
+        "Human vs Agent Performance Gaps",
+        "Mechanisms of Repeated Failure"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+      "title": "Self Improving AI Agents Still Need a Verifier They Cannot Fool",
+      "infographic_count": 3,
+      "templates": [
+        "process_chevrons",
+        "comparison_columns",
+        "fact_box_sidebar"
+      ],
+      "roles": [
+        "process",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Self Improvement Verification Pipeline",
+        "Verifier Strength vs. Gain Type",
+        "Verifier Checklist for Agents"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

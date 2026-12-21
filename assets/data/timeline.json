@@ -1,0 +1,63 @@
+[
+ {
+  "year": 2019,
+  "date": "2019",
+  "text": "It estimated that the task length at which frontier models succeed half the time has been doubling roughly every seven months since 2019, using a suite of software and research tasks. That is an empirical regularity, not a timetable for full autonomy.",
+  "markers": [
+   27,
+   28
+  ],
+  "page": "/autonomous-and-self-improving-ai-agents/",
+  "page_title": "What Autonomous AI Agents Can Really Do Today"
+ },
+ {
+  "year": 2019,
+  "date": "2019",
+  "text": "The task length at which frontier models succeed half the time has been doubling roughly every seven months since 2019, but that is a horizon trend, not a repeated-trial reliability measure.",
+  "markers": [
+   19,
+   20
+  ],
+  "page": "/long-running-ai-agents-fail-on-repeated/",
+  "page_title": "Why Long Running AI Agents Fail on the Tenth Try"
+ },
+ {
+  "year": 2023,
+  "date": "2023",
+  "text": "AutoGPT and BabyAGI made the idea vivid in 2023: give a model a goal, let it decompose the work, call tools and keep going. Their demonstrations were influential, but they also exposed the core weakness.",
+  "markers": [
+   5,
+   6
+  ],
+  "page": "/autonomous-and-self-improving-ai-agents/",
+  "page_title": "What Autonomous AI Agents Can Really Do Today"
+ },
+ {
+  "year": 2024,
+  "date": "2024",
+  "text": "SWE-agent introduced an agent-computer interface designed around how a model reads and edits code, rather than treating the repository as a pile of text. OpenHands, formerly OpenDevin, turned similar ideas into an open platform for software-development agents. Devin was launched in March 2024 as an autonomous software engineer, and its promotion set expectations for the category. By mid-2025, Clau",
+  "markers": [
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26
+  ],
+  "page": "/autonomous-and-self-improving-ai-agents/",
+  "page_title": "What Autonomous AI Agents Can Really Do Today"
+ },
+ {
+  "year": 2024,
+  "date": "2024",
+  "text": "Devin was introduced in March 2024 as the first AI software engineer. An independent month-long trial reported that it solved only a small minority of 20 real tasks and often required detailed guidance, which is a useful corrective to promotional demos.",
+  "markers": [
+   12,
+   20
+  ],
+  "page": "/can-ai-coding-agents-really-fix-real/",
+  "page_title": "Can AI Coding Agents Really Fix Real Software Bugs?"
+ }
+]

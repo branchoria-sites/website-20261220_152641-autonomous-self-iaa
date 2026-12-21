@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "page_count": 4,
+  "total_page_seconds": 50.2137,
+  "average_page_seconds": 12.5534,
+  "phase_totals_seconds": {
+    "media_svg": 43.3361,
+    "monetization": 5.0651,
+    "content_assembly": 0.7824,
+    "quality_write": 0.7096,
+    "internal_links": 0.1613,
+    "content_cleanup_final": 0.1455,
+    "youtube": 0.0115,
+    "content_cleanup_initial": 0.0019,
+    "preparation": 0.0004
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Autonomous_and_self-improving_AI_a_6f4ff5",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 14.7693,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0538,
+        "content_cleanup_final": 0.0526,
+        "media_svg": 11.0469,
+        "youtube": 0.0038,
+        "content_assembly": 0.2483,
+        "monetization": 3.1292,
+        "quality_write": 0.234
+      }
+    },
+    {
+      "base_name": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.3103,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0483,
+        "content_cleanup_final": 0.0289,
+        "media_svg": 10.9632,
+        "youtube": 0.003,
+        "content_assembly": 0.1649,
+        "monetization": 0.9448,
+        "quality_write": 0.1567
+      }
+    },
+    {
+      "base_name": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.0391,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0423,
+        "content_cleanup_final": 0.0317,
+        "media_svg": 10.6717,
+        "youtube": 0.0027,
+        "content_assembly": 0.1892,
+        "monetization": 0.9372,
+        "quality_write": 0.1636
+      }
+    },
+    {
+      "base_name": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.095,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0169,
+        "content_cleanup_final": 0.0323,
+        "media_svg": 10.6543,
+        "youtube": 0.002,
+        "content_assembly": 0.18,
+        "monetization": 0.0539,
+        "quality_write": 0.1553
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Autonomous_and_self-improving_AI_a_6f4ff5",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 14.7693,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0538,
+        "content_cleanup_final": 0.0526,
+        "media_svg": 11.0469,
+        "youtube": 0.0038,
+        "content_assembly": 0.2483,
+        "monetization": 3.1292,
+        "quality_write": 0.234
+      }
+    },
+    {
+      "base_name": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.3103,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0483,
+        "content_cleanup_final": 0.0289,
+        "media_svg": 10.9632,
+        "youtube": 0.003,
+        "content_assembly": 0.1649,
+        "monetization": 0.9448,
+        "quality_write": 0.1567
+      }
+    },
+    {
+      "base_name": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 12.0391,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0005,
+        "internal_links": 0.0423,
+        "content_cleanup_final": 0.0317,
+        "media_svg": 10.6717,
+        "youtube": 0.0027,
+        "content_assembly": 0.1892,
+        "monetization": 0.9372,
+        "quality_write": 0.1636
+      }
+    },
+    {
+      "base_name": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 11.095,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0003,
+        "internal_links": 0.0169,
+        "content_cleanup_final": 0.0323,
+        "media_svg": 10.6543,
+        "youtube": 0.002,
+        "content_assembly": 0.18,
+        "monetization": 0.0539,
+        "quality_write": 0.1553
+      }
+    }
+  ],
+  "timed_pages": 4,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 4,
+    "reused_pages": 0,
+    "rebuilt_pages": 4,
+    "error_pages": 0,
+    "page_work_wall_seconds": 30.8813,
+    "rebuilt_pages_per_minute": 7.7717,
+    "queued_rebuild_pages_per_minute": 7.7717,
+    "apparent_page_work_speedup": 1.626,
+    "worker_cpu_clock": "process",
+    "worker_cpu_seconds": 42.5937,
+    "worker_process_cpu_seconds": 42.5937,
+    "worker_thread_cpu_seconds": 42.5937,
+    "worker_cpu_to_wall_ratio": 1.3793,
+    "page_work_parallel_efficiency": 0.542,
+    "worker_cpu_per_slot": 0.4598,
+    "youtube_cache_prepare": {
+      "entries": 11,
+      "updated": false,
+      "elapsed_seconds": 0.0009
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 4,
+      "successful_pages": 4,
+      "failed_pages": 0,
+      "worker_summary": {
+        "60540": {
+          "pages": 2,
+          "successes": 2,
+          "failures": 0,
+          "total_worker_seconds": 25.8804,
+          "max_worker_seconds": 14.778,
+          "total_worker_process_cpu_seconds": 21.4218,
+          "total_worker_thread_cpu_seconds": 21.4218,
+          "total_worker_cpu_seconds": 21.4218,
+          "last_base_name": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09"
+        },
+        "18028": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 12.3184,
+          "max_worker_seconds": 12.3184,
+          "total_worker_process_cpu_seconds": 10.6719,
+          "total_worker_thread_cpu_seconds": 10.6719,
+          "total_worker_cpu_seconds": 10.6719,
+          "last_base_name": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4"
+        },
+        "61252": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 12.0465,
+          "max_worker_seconds": 12.0465,
+          "total_worker_process_cpu_seconds": 10.5,
+          "total_worker_thread_cpu_seconds": 10.5,
+          "total_worker_cpu_seconds": 10.5,
+          "last_base_name": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "Autonomous_and_self-improving_AI_a_6f4ff5",
+          "level": 1,
+          "success": true,
+          "worker_pid": 60540,
+          "worker_duration_seconds": 14.778,
+          "worker_process_cpu_seconds": 10.8906,
+          "worker_thread_cpu_seconds": 10.8906,
+          "total_seconds": 14.7693,
+          "worker_started_at_utc": "2026-12-21T00:29:05.909093Z",
+          "worker_finished_at_utc": "2026-12-21T00:29:20.678418Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4",
+          "level": 2,
+          "success": true,
+          "worker_pid": 18028,
+          "worker_duration_seconds": 12.3184,
+          "worker_process_cpu_seconds": 10.6719,
+          "worker_thread_cpu_seconds": 10.6719,
+          "total_seconds": 12.3103,
+          "worker_started_at_utc": "2026-12-21T00:29:10.704471Z",
+          "worker_finished_at_utc": "2026-12-21T00:29:23.014781Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711",
+          "level": 2,
+          "success": true,
+          "worker_pid": 61252,
+          "worker_duration_seconds": 12.0465,
+          "worker_process_cpu_seconds": 10.5,
+          "worker_thread_cpu_seconds": 10.5,
+          "total_seconds": 12.0391,
+          "worker_started_at_utc": "2026-12-21T00:29:15.489494Z",
+          "worker_finished_at_utc": "2026-12-21T00:29:27.528635Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09",
+          "level": 2,
+          "success": true,
+          "worker_pid": 60540,
+          "worker_duration_seconds": 11.1024,
+          "worker_process_cpu_seconds": 10.5312,
+          "worker_thread_cpu_seconds": 10.5312,
+          "total_seconds": 11.095,
+          "worker_started_at_utc": "2026-12-21T00:29:20.687591Z",
+          "worker_finished_at_utc": "2026-12-21T00:29:31.782644Z",
+          "result_merge_seconds": 0.0
+        }
+      ],
+      "cpu_clock": "process",
+      "worker_cpu_seconds": 42.5937,
+      "total_worker_cpu_seconds": 42.5937,
+      "worker_process_cpu_seconds": 42.5937,
+      "worker_thread_cpu_seconds": 42.5937,
+      "total_worker_process_cpu_seconds": 42.5937,
+      "total_worker_thread_cpu_seconds": 42.5937
+    }
+  }
+}

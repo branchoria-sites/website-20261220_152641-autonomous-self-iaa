@@ -1,0 +1,1240 @@
+{
+ "nodes": [
+  {
+   "id": "/autonomous-and-self-improving-ai-agents/",
+   "label": "What Autonomous AI Agents Can Really Do Today",
+   "kind": "page",
+   "words": 1838
+  },
+  {
+   "id": "/can-ai-coding-agents-really-fix-real/",
+   "label": "Can AI Coding Agents Really Fix Real Software Bugs?",
+   "kind": "page",
+   "words": 1490
+  },
+  {
+   "id": "/long-running-ai-agents-fail-on-repeated/",
+   "label": "Why Long Running AI Agents Fail on the Tenth Try",
+   "kind": "page",
+   "words": 1466
+  },
+  {
+   "id": "/self-improvement/",
+   "label": "Self Improving AI Agents Still Need a Verifier They Cannot Fool",
+   "kind": "page",
+   "words": 1608
+  }
+ ],
+ "edges": [
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "/can-ai-coding-agents-really-fix-real/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "/long-running-ai-agents-fail-on-repeated/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "/self-improvement/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://www.anthropic.com/engineering/building-effective-agents",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2210.03629",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://github.com/Significant-Gravitas/AutoGPT",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://github.com/yoheinakajima/babyagi",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2308.03688",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2308.11432",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://langchain-ai.github.io/langgraph/",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2308.08155",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://docs.crewai.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2308.00352",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2307.07924",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://www.anthropic.com/engineering/building-effective-agents",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://cognition.ai/blog/dont-build-multi-agents",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2407.01489",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://langchain-ai.github.io/langgraph/",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2308.08155",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://docs.crewai.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2405.15793",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2407.16741",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://github.com/All-Hands-AI/OpenHands",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2308.00352",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2307.07924",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2305.16291",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://github.com/jennyzzt/dgm",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2310.06770",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://openai.com/index/introducing-swe-bench-verified/",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://www.swebench.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2405.15793",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2407.16741",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://github.com/All-Hands-AI/OpenHands",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://cognition.ai/blog/introducing-devin",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://docs.anthropic.com/en/docs/claude-code/overview",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://github.com/openai/codex",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://aider.chat/docs/benchmarks.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2407.01489",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2503.14499",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2303.11366",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2310.02304",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2410.04444",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2505.22954",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2505.22954",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://github.com/jennyzzt/dgm",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2506.10943",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2305.16291",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://voyager.minedojo.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2408.06292",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2504.08066",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2311.12983",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2404.07972",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2307.13854",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2406.12045",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://www.anthropic.com/engineering/building-effective-agents",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2308.11432",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://genai.owasp.org/llm-top-10/",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2406.13352",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2403.02691",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2505.22954",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://github.com/jennyzzt/dgm",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://www.nist.gov/itl/ai-risk-management-framework",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://arxiv.org/abs/2505.22954",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://www.nist.gov/itl/ai-risk-management-framework",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://openai.com/index/computer-using-agent/",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://deepmind.google/technologies/project-mariner/",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://docs.anthropic.com/en/docs/claude-code/overview",
+   "kind": "cites"
+  },
+  {
+   "source": "/autonomous-and-self-improving-ai-agents/",
+   "target": "https://github.com/openai/codex",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "/autonomous-and-self-improving-ai-agents/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "/long-running-ai-agents-fail-on-repeated/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "/self-improvement/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2310.06770",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://www.swebench.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://openai.com/index/introducing-swe-bench-verified/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2310.06770",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2407.01489",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2405.15793",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2310.06770",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://github.com/princeton-nlp/SWE-bench",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2310.06770",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2407.01489",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://github.com/OpenAutoCoder/Agentless",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2310.06770",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2310.06770",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://github.com/princeton-nlp/SWE-bench",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://github.com/princeton-nlp/SWE-bench/tree/main/docker",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2310.06770",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Lite",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://openai.com/index/introducing-swe-bench-verified/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://openai.com/index/introducing-swe-bench-verified/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://www.swebench.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2405.15793",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://github.com/princeton-nlp/SWE-agent",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2407.16741",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://github.com/All-Hands-AI/OpenHands",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://docs.anthropic.com/en/docs/claude-code/overview",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://github.com/openai/codex",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2407.01489",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://github.com/OpenAutoCoder/Agentless",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2504.11167",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://openai.com/index/introducing-swe-bench-verified/",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2504.11167",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2410.03859",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://aider.chat/docs/benchmarks.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://cognition.ai/blog/introducing-devin",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://www.answer.ai/posts/2024-09-12-devin.html",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2405.15793",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://arxiv.org/abs/2407.01489",
+   "kind": "cites"
+  },
+  {
+   "source": "/can-ai-coding-agents-really-fix-real/",
+   "target": "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "/autonomous-and-self-improving-ai-agents/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "/can-ai-coding-agents-really-fix-real/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "/self-improvement/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2406.12045",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2311.12983",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2404.07972",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2307.13854",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2406.12045",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2406.12045",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2407.01502",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://www.anthropic.com/engineering/building-effective-agents",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2407.01502",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2407.01502",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2406.12045",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://github.com/sierra-research/tau-bench",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2311.12983",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2404.07972",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://github.com/xlang-ai/OSWorld",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2307.13854",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://webarena.dev/",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2412.14161",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2308.03688",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2503.14499",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2407.01502",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://www.anthropic.com/engineering/building-effective-agents",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2307.03172",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2303.11366",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2406.12045",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2404.07972",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2307.13854",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2407.01502",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2406.12045",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://genai.owasp.org/llm-top-10/",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2407.01502",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2412.14161",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://www.anthropic.com/engineering/building-effective-agents",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://www.anthropic.com/engineering/building-effective-agents",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2407.01502",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2407.01502",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://genai.owasp.org/llm-top-10/",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://www.nist.gov/itl/ai-risk-management-framework",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2311.12983",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2404.07972",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2307.13854",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2406.12045",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2407.01502",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://arxiv.org/abs/2407.01502",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://www.anthropic.com/engineering/building-effective-agents",
+   "kind": "cites"
+  },
+  {
+   "source": "/long-running-ai-agents-fail-on-repeated/",
+   "target": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "/autonomous-and-self-improving-ai-agents/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "/can-ai-coding-agents-really-fix-real/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "/long-running-ai-agents-fail-on-repeated/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://www.nature.com/articles/s41586-023-06924-6",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2506.13131",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2305.16291",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2505.22954",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://www.nature.com/articles/s41586-023-06924-6",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2305.16291",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2505.22954",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2303.11366",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2310.02304",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2203.14465",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2506.10943",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2408.06292",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2504.08066",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2303.11366",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://github.com/noahshinn/reflexion",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2310.02304",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://www.nature.com/articles/s41586-023-06924-6",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2305.16291",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2505.22954",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2203.14465",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2506.10943",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://www.pnas.org/doi/10.1073/pnas.1611835114",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://www.nature.com/articles/s41586-023-06924-6",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://github.com/google-deepmind/funsearch",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2506.13131",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2305.16291",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://voyager.minedojo.org/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://github.com/MineDojo/Voyager",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2505.22954",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://github.com/jennyzzt/dgm",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2310.06770",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://openai.com/index/introducing-swe-bench-verified/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://openai.com/index/faulty-reward-functions/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2506.10943",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://www.pnas.org/doi/10.1073/pnas.1611835114",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2505.22954",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://github.com/jennyzzt/dgm",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2310.06770",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://www.swebench.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2408.06292",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2504.08066",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2303.11366",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/cs/0309048",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2410.04444",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://www.anthropic.com/engineering/building-effective-agents",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2505.22954",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://openai.com/index/faulty-reward-functions/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://www.nature.com/articles/s41586-023-06924-6",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2303.11366",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2310.06770",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://www.swebench.com/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://openai.com/index/faulty-reward-functions/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://arxiv.org/abs/2505.22954",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://github.com/jennyzzt/dgm",
+   "kind": "cites"
+  },
+  {
+   "source": "/self-improvement/",
+   "target": "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "kind": "cites"
+  }
+ ]
+}

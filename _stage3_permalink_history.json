@@ -1,0 +1,27 @@
+{
+  "contract_version": "SLUG_PERMALINK_HISTORY_V1",
+  "lifecycle_contract_version": "SLUG_LIFECYCLE_CONTRACT_V1",
+  "pages": {
+    "Autonomous_and_self-improving_AI_a_6f4ff5": {
+      "permalink": "/autonomous-and-self-improving-ai-agents/",
+      "title": "What Autonomous AI Agents Can Really Do Today"
+    },
+    "Autonomous_and_self-improving_AI_a_6f4ff5_coding_agents_swe_bench_c050b4": {
+      "permalink": "/can-ai-coding-agents-really-fix-real/",
+      "title": "Can AI Coding Agents Really Fix Real Software Bugs?"
+    },
+    "Autonomous_and_self-improving_AI_a_6f4ff5_index": {
+      "permalink": "/autonomous-and-self-improving-ai-agents/contents/",
+      "title": "Autonomous and self improving AI agents: All Topics"
+    },
+    "Autonomous_and_self-improving_AI_a_6f4ff5_long_running_reliability_5b7711": {
+      "permalink": "/long-running-ai-agents-fail-on-repeated/",
+      "title": "Why Long Running AI Agents Fail on the Tenth Try"
+    },
+    "Autonomous_and_self-improving_AI_a_6f4ff5_self_improving_verifiers_3fae09": {
+      "permalink": "/self-improvement/",
+      "title": "Self Improving AI Agents Still Need a Verifier They Cannot Fool"
+    }
+  },
+  "records": []
+}
