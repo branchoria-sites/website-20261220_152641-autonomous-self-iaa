@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://branchoria-sites.github.io/website-20261220_152641-autonomous-self-iaa/sitemap.xml
+Sitemap: http://agent-autonomy.branchoria.com/sitemap.xml
